@@ -34,7 +34,7 @@ class UserWorkflowTests(unittest.TestCase):
         connection.row_factory = sqlite3.Row
         return connection
 
-    def test_primary_navigation_has_seven_tabs_in_order(self):
+    def test_primary_navigation_matches_local_order(self):
         response = self.client.get('/')
         navigation = re.search(
             rb'<nav aria-label="Primary navigation">(.*?)</nav>',
@@ -48,7 +48,10 @@ class UserWorkflowTests(unittest.TestCase):
         ]
         self.assertEqual(
             labels,
-            ['For You', 'Songs', 'Albums', 'Musicians', 'Genres', 'Search', 'My Account'],
+            [
+                'For You', 'Songs', 'Albums', 'Musicians', 'Genres',
+                'Moments', 'Posts', 'Search', 'My Account',
+            ],
         )
 
     def register(self, username='listener_one'):

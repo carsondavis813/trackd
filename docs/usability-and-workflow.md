@@ -5,7 +5,8 @@
 Run with `python -m unittest discover -s tests -v`. The latest run passed all
 six tests:
 
-1. Verify the seven primary navigation tabs appear in the required order.
+1. Verify the primary navigation, including Moments and Posts, matches the
+   local site's order.
 2. Browse the catalog, register, write album and song reviews, sign out, sign
    back in, and verify both reviews remain in the account diary.
 3. Verify a signed-out visitor is sent to sign-in before reviewing and can
