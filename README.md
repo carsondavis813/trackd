@@ -47,12 +47,13 @@ The curated cross-genre catalog is bundled in `data/genre_catalog.json` and appl
 
 To refresh a local database directly from Deezer, run `python add_genre_catalog.py`; use `python add_genre_catalog.py --dry-run` to verify selections without writing to SQLite. That optional importer is additive and safe to rerun.
 
-The imported catalog is available at `/songs`; album pages show tracklists, and musician profiles show their imported albums, songs, photo credits, and genre tags.
+The imported catalog is available at `/songs`; `/albums` provides a dedicated album browser, while `/search` searches albums, songs, musicians, and genres. Album pages show tracklists, and musician profiles show their imported albums, songs, photo credits, and genre tags.
 
 **Files:**
 - `app.py`: Flask routes, database setup, seeded catalog, review saving.
 - `templates/base.html`: shared header/footer.
-- `templates/index.html`: homepage, search, album grid, review feed.
+- `templates/index.html`: personalized homepage and discovery feed.
+- `templates/albums.html` and `templates/search.html`: album catalog and cross-catalog search.
 - `templates/album.html`: album detail/review form.
 - `templates/genres.html` and `templates/genre.html`: genre directory and genre-filtered albums.
 - `templates/musicians.html` and `templates/musician.html`: musician directory and profiles.
@@ -60,7 +61,7 @@ The imported catalog is available at `/songs`; album pages show tracklists, and 
 - `catalog_sync.py`: optional MusicBrainz and Wikimedia Commons catalog importer.
 - `add_genre_catalog.py`: targeted cross-genre artist, album, and track importer.
 - `templates/coming_soon.html`: placeholder for sections not built yet.
-- `static/style.css`, `static/genres.css`, `static/musicians.css`, and `static/catalog.css`: visual design.
+- `static/style.css`, `static/genres.css`, `static/musicians.css`, `static/catalog.css`, and `static/catalog-pages.css`: visual design.
 - `requirements.txt`: Python dependencies.
 
 **Important:** This is still a development MVP, not a fully hardened public social network. It supports accounts, CSRF-protected forms, and account-linked reviews, but it does not yet include email verification, password recovery, account moderation, or abuse reporting. Configure a strong `TRACKD_SECRET_KEY` in deployment and use HTTPS (`TRACKD_SECURE_COOKIE=true`). Do not enable Flask's debugger on a public server. Official release cover artwork is shown from the Cover Art Archive when available; unreleased or unverified catalog entries should not be added. The album cover graphics are CSS placeholders; song and album metadata comes from MusicBrainz when imported.

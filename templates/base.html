@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="{{ url_for('static', filename='genres.css') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='musicians.css') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='catalog.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='catalog-pages.css') }}">
 </head>
 <body>
   <header class="topbar"><div class="container nav">
@@ -15,12 +16,12 @@
     <nav aria-label="Primary navigation">
       <a href="{{ url_for('index') }}">For You</a>
       <a href="{{ url_for('songs_index') }}">Songs</a>
-      <a href="{{ url_for('albums_index') }}">Albums</a>
+      <a class="{{ 'active' if request.endpoint == 'albums_index' else '' }}" href="{{ url_for('albums_index') }}">Albums</a>
       <a href="{{ url_for('musicians_index') }}">Musicians</a>
       <a href="{{ url_for('genres_index') }}">Genres</a>
       <a class="{{ 'active' if request.endpoint == 'moments_index' else '' }}" href="{{ url_for('moments_index') }}">Moments</a>
       <a class="{{ 'active' if request.endpoint in ['reviews_index', 'posts_index'] else '' }}" href="{{ url_for('posts_index') }}">Posts</a>
-      <a href="{{ url_for('index') }}#search">Search</a>
+      <a class="{{ 'active' if request.endpoint == 'search_index' else '' }}" href="{{ url_for('search_index') }}">Search</a>
       {% if current_user %}<a href="{{ url_for('account') }}">My Account</a>{% else %}<a href="{{ url_for('login') }}">My Account</a>{% endif %}
     </nav>
   </div></header>

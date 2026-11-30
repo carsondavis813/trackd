@@ -53,6 +53,41 @@ class UserWorkflowTests(unittest.TestCase):
                 'Moments', 'Posts', 'Search', 'My Account',
             ],
         )
+        self.assertIn(b'href="/search"', navigation.group(1))
+
+    def test_search_is_a_separate_cross_catalog_page(self):
+        with closing(self.database()) as db:
+            album = db.execute('SELECT title FROM albums ORDER BY id LIMIT 1').fetchone()
+            song = db.execute('SELECT title FROM songs ORDER BY id LIMIT 1').fetchone()
+            musician = db.execute('SELECT name FROM musicians ORDER BY id LIMIT 1').fetchone()
+            genre = db.execute('SELECT name FROM genres ORDER BY id LIMIT 1').fetchone()
+
+        page = self.client.get('/search')
+        self.assertEqual(page.status_code, 200)
+        self.assertIn(b'FIND YOUR NEXT LISTEN', page.data)
+        self.assertNotIn(b'THE MUSIC COMMUNITY', page.data)
+        album_results = self.client.get('/search', query_string={'q': album['title']})
+        self.assertIn(b'Albums', album_results.data)
+        self.assertIn(album['title'].encode(), album_results.data)
+        song_results = self.client.get('/search', query_string={'q': song['title']})
+        self.assertIn(b'Songs', song_results.data)
+        self.assertIn(song['title'].encode(), song_results.data)
+        musician_results = self.client.get('/search', query_string={'q': musician['name']})
+        self.assertEqual(musician_results.status_code, 200)
+        self.assertIn(b'Musicians', musician_results.data)
+        self.assertIn(musician['name'].encode(), musician_results.data)
+        genre_results = self.client.get('/search', query_string={'q': genre['name']})
+        self.assertIn(b'Genres', genre_results.data)
+        self.assertIn(genre['name'].encode(), genre_results.data)
+        empty_results = self.client.get('/search', query_string={'q': 'unlikely-trackd-no-match-9382'})
+        self.assertIn(b'No matches', empty_results.data)
+
+    def test_albums_has_a_dedicated_catalog_page(self):
+        response = self.client.get('/albums?sort=newest')
+        self.assertEqual(response.status_code, 200)
+        self.assertIn(b'THE ALBUM LIBRARY', response.data)
+        self.assertIn(b'Album catalog', response.data)
+        self.assertNotIn(b'THE MUSIC COMMUNITY', response.data)
 
     def register(self, username='listener_one'):
         page = self.client.get('/register')

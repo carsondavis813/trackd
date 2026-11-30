@@ -924,6 +924,66 @@ def index():
         genres_by_musician=genres_by_musician, genre_slugs=GENRE_SLUGS,
         preferred_genres=preferred_genres, sort='trending')
 
+
+@app.route('/search')
+def search_index():
+    query = request.args.get('q', '').strip()
+    albums = []
+    songs = []
+    musicians = []
+    genres = []
+    if query:
+        normalized_query = query.lower()
+        pattern = f'%{normalized_query}%'
+        with get_db() as db:
+            albums = db.execute(
+                '''SELECT * FROM albums
+                   WHERE lower(title) LIKE ? OR lower(artist) LIKE ?
+                   ORDER BY CASE WHEN lower(title) = ? THEN 0
+                                 WHEN lower(artist) = ? THEN 1 ELSE 2 END,
+                            title COLLATE NOCASE
+                   LIMIT 24''',
+                (pattern, pattern, normalized_query, normalized_query),
+            ).fetchall()
+            songs = db.execute(
+                '''SELECT songs.*, albums.title AS album_title, albums.artist,
+                          albums.cover_url, albums.art_class
+                   FROM songs JOIN albums ON albums.id = songs.album_id
+                   WHERE lower(songs.title) LIKE ? OR lower(albums.title) LIKE ?
+                      OR lower(albums.artist) LIKE ?
+                   ORDER BY CASE WHEN lower(songs.title) = ? THEN 0 ELSE 1 END,
+                            albums.title COLLATE NOCASE, songs.track_number
+                   LIMIT 30''',
+                (pattern, pattern, pattern, normalized_query),
+            ).fetchall()
+            musicians = db.execute(
+                '''SELECT DISTINCT musicians.* FROM musicians
+                   LEFT JOIN album_musicians ON album_musicians.musician_id = musicians.id
+                   LEFT JOIN albums ON albums.id = album_musicians.album_id
+                   WHERE lower(musicians.name) LIKE ? OR lower(albums.title) LIKE ?
+                      OR lower(albums.artist) LIKE ?
+                   ORDER BY CASE WHEN lower(musicians.name) = ? THEN 0 ELSE 1 END,
+                            musicians.name COLLATE NOCASE
+                   LIMIT 12''',
+                (pattern, pattern, pattern, normalized_query),
+            ).fetchall()
+            genres = db.execute(
+                '''SELECT * FROM genres
+                   WHERE lower(name) LIKE ? OR lower(slug) LIKE ?
+                   ORDER BY name COLLATE NOCASE
+                   LIMIT 12''',
+                (pattern, pattern),
+            ).fetchall()
+    return render_template(
+        'search.html',
+        query=query,
+        albums=albums,
+        songs=songs,
+        musicians=musicians,
+        genres=genres,
+    )
+
+
 @app.route('/reviews')
 def reviews_index():
     return posts_index()
@@ -997,12 +1057,8 @@ def albums_index():
                                year DESC, title COLLATE NOCASE LIMIT 300'''
         albums = db.execute(albums_query).fetchall()
         genres_by_album = get_album_genres(db, [album['id'] for album in albums])
-        recent = db.execute('''SELECT reviews.*, albums.title AS album_title,
-                              albums.art_class AS art_class FROM reviews
-                              JOIN albums ON albums.id = reviews.album_id
-                              ORDER BY reviews.id DESC LIMIT 4''').fetchall()
     return render_template(
-        'index.html', albums=albums, recent=recent, query='',
+        'albums.html', albums=albums,
         genres_by_album=genres_by_album, genre_slugs=GENRE_SLUGS,
         sort=sort,
     )

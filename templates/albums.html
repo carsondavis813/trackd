@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% block title %}Albums · Trackd{% endblock %}
+{% block content %}
+<section class="section-head catalog-page-head">
+  <div>
+    <div class="kicker">THE ALBUM LIBRARY</div>
+    <h1>Albums<span class="green-dot">.</span></h1>
+    <p>Browse, compare, and find your next full-length listen.</p>
+    <span class="catalog-count">{{ albums|length }} albums in the catalog</span>
+  </div>
+  <a class="text-link" href="{{ url_for('search_index') }}">Search all music ↗</a>
+</section>
+<nav class="sort-controls" aria-label="Album sorting">
+  <span>Sort by</span>
+  <a class="{{ 'active' if sort == 'trending' else '' }}" href="{{ url_for('albums_index', sort='trending') }}">Trending</a>
+  <a class="{{ 'active' if sort == 'popular' else '' }}" href="{{ url_for('albums_index', sort='popular') }}">Most popular</a>
+  <a class="{{ 'active' if sort == 'newest' else '' }}" href="{{ url_for('albums_index', sort='newest') }}">Newest</a>
+</nav>
+<section class="album-grid catalog-album-grid" aria-label="Album catalog">
+  {% for album in albums %}
+  <article class="album-card">
+    <a href="{{ url_for('album_detail', album_id=album.id) }}">
+      {% if album.cover_url %}
+      <img class="album-cover" src="{{ album.cover_url }}" alt="{{ album.title }} album cover" loading="lazy">
+      {% else %}
+      <div class="album-art {{ album.art_class }}"><span class="cover-title">{{ album.title }}</span><span class="cover-artist">{{ album.artist }}</span></div>
+      {% endif %}
+      <div class="album-title">{{ album.title }}</div>
+      <div class="album-meta">{{ album.artist }} · {{ album.year }}</div>
+    </a>
+    <div class="catalog-album-stats">
+      <span>{% if album.review_count %}★ {{ '%.1f'|format(album.average_rating) }}{% else %}Not rated{% endif %}</span>
+      <span>{{ album.review_count }} reviews</span>
+      {% if album.moment_count %}<span>{{ album.moment_count }} moments</span>{% endif %}
+    </div>
+    <div class="genre-tags">
+      {% for genre in genres_by_album[album.id] %}
+      <span class="genre"><a href="{{ url_for('genre_detail', slug=genre_slugs[genre]) }}">{{ genre }}</a></span>
+      {% endfor %}
+    </div>
+  </article>
+  {% else %}
+  <p class="empty">No albums found.</p>
+  {% endfor %}
+</section>
+{% endblock %}

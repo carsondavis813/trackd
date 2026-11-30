@@ -1,0 +1,87 @@
+{% extends 'base.html' %}
+{% block title %}Search · Trackd{% endblock %}
+{% block content %}
+<section class="section-head catalog-page-head search-page-head">
+  <div>
+    <div class="kicker">FIND YOUR NEXT LISTEN</div>
+    <h1>Search<span class="green-dot">.</span></h1>
+    <p>Search across albums, songs, musicians, and genres.</p>
+  </div>
+  <form action="{{ url_for('search_index') }}" method="get" class="search" role="search">
+    <label class="visually-hidden" for="catalog-search">Search all music</label>
+    <span aria-hidden="true">⌕</span>
+    <input id="catalog-search" type="search" name="q" value="{{ query }}" placeholder="Try an artist, song, or genre">
+    <button type="submit">Search</button>
+  </form>
+</section>
+{% if query %}
+  {% set result_count = albums|length + songs|length + musicians|length + genres|length %}
+  <p class="search-summary">Showing {{ result_count }} results for <strong>“{{ query }}”</strong></p>
+  {% if result_count %}
+  <div class="search-results-grid">
+    {% if albums %}
+    <section class="search-result-group">
+      <div class="search-result-heading"><h2>Albums</h2><span>{{ albums|length }}</span></div>
+      {% for album in albums %}
+      <a class="search-result-row" href="{{ url_for('album_detail', album_id=album.id) }}">
+        {% if album.cover_url %}<img class="search-result-art" src="{{ album.cover_url }}" alt="" loading="lazy">{% else %}<span class="search-result-art search-result-art-placeholder {{ album.art_class }}">{{ album.title[0] }}</span>{% endif %}
+        <span class="search-result-copy"><strong>{{ album.title }}</strong><small>{{ album.artist }} · {{ album.year }}</small></span>
+        <span class="search-result-arrow" aria-hidden="true">↗</span>
+      </a>
+      {% endfor %}
+    </section>
+    {% endif %}
+    {% if songs %}
+    <section class="search-result-group">
+      <div class="search-result-heading"><h2>Songs</h2><span>{{ songs|length }}</span></div>
+      {% for song in songs %}
+      <a class="search-result-row" href="{{ url_for('song_detail', song_id=song.id) }}">
+        {% if song.cover_url %}<img class="search-result-art" src="{{ song.cover_url }}" alt="" loading="lazy">{% else %}<span class="search-result-art search-result-art-placeholder {{ song.art_class }}">{{ song.title[0] }}</span>{% endif %}
+        <span class="search-result-copy"><strong>{{ song.title }}</strong><small>{{ song.artist }} · {{ song.album_title }}</small></span>
+        <span class="search-result-arrow" aria-hidden="true">↗</span>
+      </a>
+      {% endfor %}
+    </section>
+    {% endif %}
+    {% if musicians %}
+    <section class="search-result-group">
+      <div class="search-result-heading"><h2>Musicians</h2><span>{{ musicians|length }}</span></div>
+      {% for musician in musicians %}
+      <a class="search-result-row" href="{{ url_for('musician_detail', slug=musician.slug) }}">
+        {% if musician.image_url %}<img class="search-result-avatar" src="{{ musician.image_url }}" alt="" loading="lazy">{% else %}<span class="search-result-avatar search-result-avatar-placeholder">{{ musician.name[0] }}</span>{% endif %}
+        <span class="search-result-copy"><strong>{{ musician.name }}</strong><small>Musician</small></span>
+        <span class="search-result-arrow" aria-hidden="true">↗</span>
+      </a>
+      {% endfor %}
+    </section>
+    {% endif %}
+    {% if genres %}
+    <section class="search-result-group">
+      <div class="search-result-heading"><h2>Genres</h2><span>{{ genres|length }}</span></div>
+      {% for genre in genres %}
+      <a class="search-result-row genre-result-row" href="{{ url_for('genre_detail', slug=genre.slug) }}">
+        <span class="genre-result-icon" aria-hidden="true">♫</span>
+        <span class="search-result-copy"><strong>{{ genre.name }}</strong><small>Genre</small></span>
+        <span class="search-result-arrow" aria-hidden="true">↗</span>
+      </a>
+      {% endfor %}
+    </section>
+    {% endif %}
+  </div>
+  {% else %}
+  <div class="empty-state search-empty"><strong>No matches for “{{ query }}”.</strong><p>Try a different title, artist, song, or genre.</p></div>
+  {% endif %}
+{% else %}
+<section class="search-empty search-start">
+  <span class="search-start-icon" aria-hidden="true">⌕</span>
+  <h2>What are you listening for?</h2>
+  <p>Search the whole Trackd catalog, or jump straight into a collection.</p>
+  <div class="search-shortcuts">
+    <a href="{{ url_for('albums_index') }}">Albums <span>↗</span></a>
+    <a href="{{ url_for('songs_index') }}">Songs <span>↗</span></a>
+    <a href="{{ url_for('musicians_index') }}">Musicians <span>↗</span></a>
+    <a href="{{ url_for('genres_index') }}">Genres <span>↗</span></a>
+  </div>
+</section>
+{% endif %}
+{% endblock %}
