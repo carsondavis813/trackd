@@ -14,4 +14,25 @@
   <div class="preview-player"><div class="kicker">30-SECOND PREVIEW</div><audio controls preload="none" src="{{ song.preview_url }}" data-song-id="{{ song.id }}">Your browser does not support audio previews.</audio></div>
   {% else %}<p class="preview-unavailable">A preview is not currently available for this track.</p>{% endif %}
 </section>
+<section class="two-column song-review-section">
+  <section class="review-form-panel">
+    <div class="kicker">YOUR TAKE</div><h2>Review this song<span class="green-dot">.</span></h2>
+    {% if average %}<p>Community average: ★ {{ average }}/5</p>{% else %}<p>No ratings yet. Your review can start the conversation.</p>{% endif %}
+    {% if current_user %}
+    <form method="post">
+      <input type="hidden" name="_csrf_token" value="{{ csrf_token() }}">
+      <label for="rating">Your rating</label>
+      <select name="rating" id="rating" required><option value="">Select a rating</option>{% for half in range(1, 11) %}<option value="{{ half / 2 }}" {% if my_review and my_review.rating == half / 2 %}selected{% endif %}>★ {{ half / 2 }} / 5</option>{% endfor %}</select>
+      <label for="song_review_category">Listening moment</label>
+      <select name="category" id="song_review_category" required>{% for category in moment_categories %}<option value="{{ category }}" {% if (my_review and my_review.category == category) or (not my_review and category == 'Chilling') %}selected{% endif %}>{{ category }}</option>{% endfor %}</select>
+      <label for="review">Your review</label>
+      <textarea id="review" name="review" maxlength="1000" rows="5" required placeholder="What stands out about this track?">{{ my_review.review_text if my_review else '' }}</textarea>
+      <button type="submit" class="primary-button">{% if my_review %}Update song review ↗{% else %}Post song review ↗{% endif %}</button>
+    </form>
+    {% else %}<p><a href="{{ url_for('login', next=request.path) }}">Log in</a> or <a href="{{ url_for('register') }}">create an account</a> to rate and review this song.</p>{% endif %}
+  </section>
+  <section class="review-list"><div class="kicker">WHAT PEOPLE THINK</div><h2>Song reviews<span class="green-dot">.</span></h2>
+    {% for review in reviews %}<article class="review-card"><div class="review-top"><strong>{{ review.display_name }}</strong><span class="stars">★ {{ review.rating }}/5</span></div>{% if review.category %}<span class="category-badge">{{ review.category }}</span>{% endif %}<p>{{ review.review_text }}</p><small>{{ review.created_at }}</small></article>{% else %}<div class="empty-state"><strong>No song reviews yet.</strong><p>Be the first to rate this track.</p></div>{% endfor %}
+  </section>
+</section>
 {% endblock %}

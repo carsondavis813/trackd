@@ -9,6 +9,8 @@ services:
         value: /var/data/trackd.db
       - key: TRACKD_SECRET_KEY
         generateValue: true
+      - key: TRACKD_SECURE_COOKIE
+        value: "true"
     disk:
       name: trackd-data
       mountPath: /var/data

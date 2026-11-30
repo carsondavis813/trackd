@@ -1,6 +1,6 @@
 # Trackd — Flask starter
 
-A local MVP of a Letterboxd-style music website. Search sample albums, post half-star ratings and reviews, browse ten genres and 30 musicians, and see recent activity. Run the optional catalog sync to import album/track metadata from MusicBrainz and artist photos from Wikimedia Commons when a reuse-compatible license and attribution are available. Albums and tracks inherit the listed musician genres. Data is stored in `trackd.db`; existing reviews are preserved.
+A Flask social music diary. Browse albums, songs, musicians, and genres; register and sign in; save half-star ratings and reviews to an account; and choose genres for personalized discovery. Existing catalog entries and community reviews are preserved during startup migrations. The SQLite database is `trackd.db` by default; set `TRACKD_DATABASE_PATH` to use another path.
 
 **Windows (Command Prompt):**
 
@@ -20,6 +20,16 @@ python -m flask --app app run --debug
 
 On subsequent runs, open Command Prompt in the project folder and run `.venv\Scripts\activate.bat` and `python -m flask --app app run --debug`.
 
+**Run the account and review workflow tests:**
+
+```bat
+python -m unittest discover -s tests -v
+```
+
+Tests use isolated temporary databases and do not reset or modify `trackd.db`.
+See [docs/database.md](docs/database.md) for the ERD, relationship notes, and
+workflow coverage.
+
 **Import albums, songs, and reusable artist photos (optional):**
 
 With the virtual environment active and an internet connection, run:
@@ -33,6 +43,10 @@ The importer checks exact artist-name matches, imports album, EP, and single rel
 
 For a broader local catalog refresh, `python deezer_catalog_sync.py` matches each listed musician against Deezer, imports available album/EP/single releases, release artwork, tracklists, durations, artist images, and 30-second preview links. The import is additive and preserves reviews and existing records. External service availability and catalog completeness may vary.
 
+The curated cross-genre catalog is bundled in `data/genre_catalog.json` and applied additively whenever the app initializes its database. This lets deployments receive the 12 artists, 19 releases, and 255 tracks without copying a local SQLite database or contacting Deezer during startup. The migration also tags existing Radiohead and Fleetwood Mac releases as Rock, and is safe to repeat.
+
+To refresh a local database directly from Deezer, run `python add_genre_catalog.py`; use `python add_genre_catalog.py --dry-run` to verify selections without writing to SQLite. That optional importer is additive and safe to rerun.
+
 The imported catalog is available at `/songs`; album pages show tracklists, and musician profiles show their imported albums, songs, photo credits, and genre tags.
 
 **Files:**
@@ -44,8 +58,9 @@ The imported catalog is available at `/songs`; album pages show tracklists, and 
 - `templates/musicians.html` and `templates/musician.html`: musician directory and profiles.
 - `templates/songs.html` and `templates/song.html`: song browser and track pages.
 - `catalog_sync.py`: optional MusicBrainz and Wikimedia Commons catalog importer.
+- `add_genre_catalog.py`: targeted cross-genre artist, album, and track importer.
 - `templates/coming_soon.html`: placeholder for sections not built yet.
 - `static/style.css`, `static/genres.css`, `static/musicians.css`, and `static/catalog.css`: visual design.
 - `requirements.txt`: Python dependencies.
 
-**Important:** Development-only. Official release cover artwork is shown from the Cover Art Archive when available; unreleased or unverified catalog entries should not be added. The sample bleood album was removed because it is not an officially released DSP album. There are **no user accounts, moderation, or CSRF protections** yet. Never deploy this directly to the public internet. The album cover graphics are CSS placeholders; song and album metadata comes from MusicBrainz when imported. Don't run the Flask debugger on a public server.
+**Important:** This is still a development MVP, not a fully hardened public social network. It supports accounts, CSRF-protected forms, and account-linked reviews, but it does not yet include email verification, password recovery, account moderation, or abuse reporting. Configure a strong `TRACKD_SECRET_KEY` in deployment and use HTTPS (`TRACKD_SECURE_COOKIE=true`). Do not enable Flask's debugger on a public server. Official release cover artwork is shown from the Cover Art Archive when available; unreleased or unverified catalog entries should not be added. The album cover graphics are CSS placeholders; song and album metadata comes from MusicBrainz when imported.

@@ -1,0 +1,1841 @@
+{
+  "artists": [
+    {
+      "name": "Radiohead",
+      "slug": "radiohead",
+      "genre": "Rock",
+      "deezer_id": 399,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/0d58cfbc90f2e776608bcdc0c45a4711/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/399"
+    },
+    {
+      "name": "Fleetwood Mac",
+      "slug": "fleetwood-mac",
+      "genre": "Rock",
+      "deezer_id": 169,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/ef23278cf3a67a3ca8404ddaa38699d4/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/169"
+    },
+    {
+      "name": "Miles Davis",
+      "slug": "miles-davis",
+      "genre": "Jazz",
+      "deezer_id": 1910,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/8d13c0527064ba50cf0d0873f4f574dc/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/1910"
+    },
+    {
+      "name": "John Coltrane",
+      "slug": "john-coltrane",
+      "genre": "Jazz",
+      "deezer_id": 2449,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/118a6e466d06d005b3356d697e7e1c0b/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/2449"
+    },
+    {
+      "name": "Bob Dylan",
+      "slug": "bob-dylan",
+      "genre": "Folk",
+      "deezer_id": 808,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/b8a57d58ceced56e2222ea8d6e6c4a85/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/808"
+    },
+    {
+      "name": "Joni Mitchell",
+      "slug": "joni-mitchell",
+      "genre": "Folk",
+      "deezer_id": 3283,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/c712ae5487e9eee83a1c6db2a230a8bc/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/3283"
+    },
+    {
+      "name": "Ludovico Einaudi",
+      "slug": "ludovico-einaudi",
+      "genre": "Classical",
+      "deezer_id": 4331,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/5aa391abaca4189309ca0087a2fed4e2/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/4331"
+    },
+    {
+      "name": "Yo-Yo Ma",
+      "slug": "yo-yo-ma",
+      "genre": "Classical",
+      "deezer_id": 58960,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/98feb07cbd68e42a0bd92b0a4b611f69/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/58960"
+    },
+    {
+      "name": "B.B. King",
+      "slug": "b-b-king",
+      "genre": "Blues",
+      "deezer_id": 3614,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/973c19d3b87d4f253c0df8f1808f3705/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/3614"
+    },
+    {
+      "name": "Muddy Waters",
+      "slug": "muddy-waters",
+      "genre": "Blues",
+      "deezer_id": 5414,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/183c51b2b94b0e67a4d47cb9682c9ba1/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/5414"
+    },
+    {
+      "name": "Hans Zimmer",
+      "slug": "hans-zimmer",
+      "genre": "Movie scores",
+      "deezer_id": 1935,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/1bd0b9f7a3cf12e01bdcc26fa69673f7/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/1935"
+    },
+    {
+      "name": "John Williams",
+      "slug": "john-williams",
+      "genre": "Movie scores",
+      "deezer_id": 805,
+      "image_url": "https://cdn-images.dzcdn.net/images/artist/97b49e5d676823f4eb400e1f8b44b736/1000x1000-000000-80-0-0.jpg",
+      "image_source_url": "https://www.deezer.com/artist/805"
+    }
+  ],
+  "releases": [
+    {
+      "title": "Kind Of Blue",
+      "artist": "Miles Davis",
+      "genre": "Jazz",
+      "year": 2021,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/88aec77a2c4a8ed8dd3c709a9fe418bc/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 1441464,
+      "tracks": [
+        {
+          "title": "So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)",
+          "track_number": 1,
+          "length_ms": 562000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/b/0/2fb28eeaa6a83dde6aef73085f64966b.mp3?hdnea=exp=1796049753~acl=/api/1/1/2/f/b/0/2fb28eeaa6a83dde6aef73085f64966b.mp3*~data=user_id=0,application_id=42~hmac=5a960cac765f83e315f71ddf6b3cebfefa9c8f732eb10faf620880f6a595cee6"
+        },
+        {
+          "title": "Freddie Freeloader (feat. John Coltrane, Cannonball Adderley, Wynton Kelly & Paul Chambers)",
+          "track_number": 2,
+          "length_ms": 586000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/a/0/13a9b49f747203e24eff4c7afd20d0aa.mp3?hdnea=exp=1796049753~acl=/api/1/1/1/3/a/0/13a9b49f747203e24eff4c7afd20d0aa.mp3*~data=user_id=0,application_id=42~hmac=35199edaad3ed7ce0929bcb270f51748c592163238e8642e9ee9b171173eec70"
+        },
+        {
+          "title": "Blue in Green (feat. John Coltrane & Bill Evans)",
+          "track_number": 3,
+          "length_ms": 337000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/e/0/9feb6b77a382161848e3d1e256f443e8.mp3?hdnea=exp=1796049753~acl=/api/1/1/9/f/e/0/9feb6b77a382161848e3d1e256f443e8.mp3*~data=user_id=0,application_id=42~hmac=fc056b56d630edb90032fc26b280b7dca06c98df355ca51c0e647f271659d779"
+        },
+        {
+          "title": "All Blues (feat. John Coltrane, Cannonball Adderley & Bill Evans)",
+          "track_number": 4,
+          "length_ms": 693000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/5/0/e35ba7c75dbf7a89d430e2cd14a242de.mp3?hdnea=exp=1796049753~acl=/api/1/1/e/3/5/0/e35ba7c75dbf7a89d430e2cd14a242de.mp3*~data=user_id=0,application_id=42~hmac=ed4300d89645d43e6e1efb76a6007a1234e580c925739e6b53e0d750b3320ffa"
+        },
+        {
+          "title": "Flamenco Sketches (feat. John Coltrane, Cannonball Adderley & Bill Evans)",
+          "track_number": 5,
+          "length_ms": 566000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/0/0/c70d965d598b0de16f08933584efb5df.mp3?hdnea=exp=1796049753~acl=/api/1/1/c/7/0/0/c70d965d598b0de16f08933584efb5df.mp3*~data=user_id=0,application_id=42~hmac=df426db84abfa765dc6781a54c7f6c6a92bcebee3f8419c777ad416ce4abf883"
+        }
+      ]
+    },
+    {
+      "title": "Bitches Brew",
+      "artist": "Miles Davis",
+      "genre": "Jazz",
+      "year": 1992,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/bbc96da10e597caa2cb32e98f9af037a/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 645702,
+      "tracks": [
+        {
+          "title": "Pharaoh's Dance",
+          "track_number": 1,
+          "length_ms": 1205000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/3/0/94344c9fe6938c57bdcf9fa9d60205cd.mp3?hdnea=exp=1796049754~acl=/api/1/1/9/4/3/0/94344c9fe6938c57bdcf9fa9d60205cd.mp3*~data=user_id=0,application_id=42~hmac=def27b6cea2c20e1aada9a849dccba6da5da747d8cd4f17ba73f17399fa3b164"
+        },
+        {
+          "title": "Bitches Brew (feat. Wayne Shorter, Bennie Maupin, John McLaughlin, Chick Corea, Joe Zawinul, Dave Holland & Harvey Brooks)",
+          "track_number": 2,
+          "length_ms": 1618000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/1/0/8b1bdcc6fbf31d87b8e16891b5198485.mp3?hdnea=exp=1796049754~acl=/api/1/1/8/b/1/0/8b1bdcc6fbf31d87b8e16891b5198485.mp3*~data=user_id=0,application_id=42~hmac=f83ebad78c511bb80676c10700d543e096317a375dc687eaf054d49186e61d29"
+        },
+        {
+          "title": "Spanish Key (feat. Wayne Shorter, Bennie Maupin, John McLaughlin, Chick Corea, Joe Zawinul, Dave Holland & Harvey Brooks)",
+          "track_number": 3,
+          "length_ms": 1052000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/d/0/4edbcf23f262ea2ab608c4c432955233.mp3?hdnea=exp=1796049754~acl=/api/1/1/4/e/d/0/4edbcf23f262ea2ab608c4c432955233.mp3*~data=user_id=0,application_id=42~hmac=9cb2c0344c29ea99c2b4527ac0cdfd986158df49e90d25b98944c23f36c3da97"
+        },
+        {
+          "title": "John McLaughlin (feat. Wayne Shorter, Bennie Maupin, John McLaughlin, Chick Corea, Joe Zawinul, Dave Holland & Harvey Brooks)",
+          "track_number": 4,
+          "length_ms": 262000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/2/0/2123e14436055a308a6d1a927f1668b3.mp3?hdnea=exp=1796049754~acl=/api/1/1/2/1/2/0/2123e14436055a308a6d1a927f1668b3.mp3*~data=user_id=0,application_id=42~hmac=8d8e27d603bcf9a680c1516337e7ee17fc7da354fb610d93d4800902ef2d4503"
+        },
+        {
+          "title": "Miles Runs the Voodoo Down (feat. Wayne Shorter, Bennie Maupin, John McLaughlin, Chick Corea, Joe Zawinul, Dave Holland & Harvey B",
+          "track_number": 5,
+          "length_ms": 842000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/e/0/50e46a90451eb12b57014810338a8b59.mp3?hdnea=exp=1796049754~acl=/api/1/1/5/0/e/0/50e46a90451eb12b57014810338a8b59.mp3*~data=user_id=0,application_id=42~hmac=90526b121ce355ea9d559a49104a316c0f6c6a212a7e629f7ff5536237831b2e"
+        },
+        {
+          "title": "Sanctuary (feat. Wayne Shorter, Bennie Maupin, John McLaughlin, Chick Corea, Joe Zawinul, Dave Holland & Harvey Brooks)",
+          "track_number": 6,
+          "length_ms": 657000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/7/0/9e721c97b5982775efa7170506bcd49f.mp3?hdnea=exp=1796049754~acl=/api/1/1/9/e/7/0/9e721c97b5982775efa7170506bcd49f.mp3*~data=user_id=0,application_id=42~hmac=e069c4c20a3a265e7042002ba1b7ad39af4fae8459d4fa53ba5b3fbff6acc4d2"
+        },
+        {
+          "title": "Feio (feat. Wayne Shorter, John McLaughlin, Chick Corea, Joe Zawinul & Dave Holland)",
+          "track_number": 7,
+          "length_ms": 709000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/b/0/85b5279ff3754256f0770dd0ffc145d8.mp3?hdnea=exp=1796049754~acl=/api/1/1/8/5/b/0/85b5279ff3754256f0770dd0ffc145d8.mp3*~data=user_id=0,application_id=42~hmac=e6946891b9aad108321e2cea6e884c8b2d7cf859b8ce637ceef4574a3f49f6c7"
+        }
+      ]
+    },
+    {
+      "title": "A Love Supreme",
+      "artist": "John Coltrane",
+      "genre": "Jazz",
+      "year": 2016,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/41ae651a2f190e6f8dff4669367e710e/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 215745,
+      "tracks": [
+        {
+          "title": "A Love Supreme, Pt. I \u2013 Acknowledgement",
+          "track_number": 1,
+          "length_ms": 462000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/e/0/a0e9db1b13396de6dfbbcb888e39ba05.mp3?hdnea=exp=1796049755~acl=/api/1/1/a/0/e/0/a0e9db1b13396de6dfbbcb888e39ba05.mp3*~data=user_id=0,application_id=42~hmac=eab769ac4478a343a2dc52f55822b261da4d9d4aa23bf8c4297d13c4b5470e8b"
+        },
+        {
+          "title": "A Love Supreme, Pt. II - Resolution",
+          "track_number": 2,
+          "length_ms": 442000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/1/0/9a1caae539584299ae8ced67f92a7555.mp3?hdnea=exp=1796049755~acl=/api/1/1/9/a/1/0/9a1caae539584299ae8ced67f92a7555.mp3*~data=user_id=0,application_id=42~hmac=275f0f082f4148b14baafe470dec5a97fe3a8f4f001c5b45da90bb4df3bb57b2"
+        },
+        {
+          "title": "A Love Supreme, Pt. III - Pursuance",
+          "track_number": 3,
+          "length_ms": 645000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/0/0/36074fdb6e19dc3428dffd8ea0496da0.mp3?hdnea=exp=1796049755~acl=/api/1/1/3/6/0/0/36074fdb6e19dc3428dffd8ea0496da0.mp3*~data=user_id=0,application_id=42~hmac=1f0c71dd5b1083a698c9bd8be10b8593203e257ab9117b3336fb85073e91ac1d"
+        },
+        {
+          "title": "A Love Supreme, Pt. IV - Psalm",
+          "track_number": 4,
+          "length_ms": 425000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/9/0/459c1d2d380bf26249b8f460d11cc225.mp3?hdnea=exp=1796049755~acl=/api/1/1/4/5/9/0/459c1d2d380bf26249b8f460d11cc225.mp3*~data=user_id=0,application_id=42~hmac=4d8718845cf12f871b705c6b662b5b8fe84461efb5e55849856a58e6ab9f2662"
+        }
+      ]
+    },
+    {
+      "title": "Blue Train",
+      "artist": "John Coltrane",
+      "genre": "Jazz",
+      "year": 2008,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/42888514a6c4258bec5487f9bfea7b44/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 100448982,
+      "tracks": [
+        {
+          "title": "Blue Train",
+          "track_number": 1,
+          "length_ms": 640000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/b/0/0fb8fba0027b9f826cebd682051c1f31.mp3?hdnea=exp=1796049756~acl=/api/1/1/0/f/b/0/0fb8fba0027b9f826cebd682051c1f31.mp3*~data=user_id=0,application_id=42~hmac=ce3e4d4aae9ae8daa6b26f8bee6282229b2889b27f5b4d93729b578481eaa7a7"
+        },
+        {
+          "title": "Moment's Notice",
+          "track_number": 2,
+          "length_ms": 549000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/f/0/95f8a31cca5a4e505e19aabb5b47f2f8.mp3?hdnea=exp=1796049756~acl=/api/1/1/9/5/f/0/95f8a31cca5a4e505e19aabb5b47f2f8.mp3*~data=user_id=0,application_id=42~hmac=53d360c4ff5055d4d83f213662b80780ae4cad6fca79ccd91869345b57e87d9f"
+        },
+        {
+          "title": "Locomotion",
+          "track_number": 3,
+          "length_ms": 434000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/2/0/092257b97c28cd7c2c5b836645126f86.mp3?hdnea=exp=1796049756~acl=/api/1/1/0/9/2/0/092257b97c28cd7c2c5b836645126f86.mp3*~data=user_id=0,application_id=42~hmac=74c27c8a8ef02a05c47583c85dced74a9959a46565da2c6f4b024eab04ad0434"
+        },
+        {
+          "title": "I'm Old Fashioned",
+          "track_number": 4,
+          "length_ms": 475000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/5/0/fc5740045b396d148f87ee27e7547b1d.mp3?hdnea=exp=1796049756~acl=/api/1/1/f/c/5/0/fc5740045b396d148f87ee27e7547b1d.mp3*~data=user_id=0,application_id=42~hmac=d0660d7c30c263fb09a722126bb53ae150a1cedbdaab29ebba4ca8e60a416767"
+        },
+        {
+          "title": "Lazy Bird",
+          "track_number": 5,
+          "length_ms": 425000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/8/0/2e858e0c62a6189a3736727faa496a3c.mp3?hdnea=exp=1796049756~acl=/api/1/1/2/e/8/0/2e858e0c62a6189a3736727faa496a3c.mp3*~data=user_id=0,application_id=42~hmac=533fea5e163b2b56693bc87c33eeb8086a68f57f844b515facd62ec4490812a0"
+        }
+      ]
+    },
+    {
+      "title": "Highway 61 Revisited",
+      "artist": "Bob Dylan",
+      "genre": "Folk",
+      "year": 1965,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/96193f14db0501c035bd43ab93960317/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 1329897,
+      "tracks": [
+        {
+          "title": "Like a Rolling Stone",
+          "track_number": 1,
+          "length_ms": 369000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/e/0/24e3297d78dc1a8bf0c73f1c92452abf.mp3?hdnea=exp=1796049757~acl=/api/1/1/2/4/e/0/24e3297d78dc1a8bf0c73f1c92452abf.mp3*~data=user_id=0,application_id=42~hmac=71d70fe0359b32522f90838d1984ffb6382eddbc5dc4389ffabd66e5f1f820ff"
+        },
+        {
+          "title": "Tombstone Blues",
+          "track_number": 2,
+          "length_ms": 355000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/f/0/49f2021274fd856619e2c11faf486194.mp3?hdnea=exp=1796049757~acl=/api/1/1/4/9/f/0/49f2021274fd856619e2c11faf486194.mp3*~data=user_id=0,application_id=42~hmac=5970299cfe099f3739177c3cc4e5690c71d693584da32bde2758f9ab159fdcf9"
+        },
+        {
+          "title": "It Takes a Lot to Laugh, It Takes a Train to Cry",
+          "track_number": 3,
+          "length_ms": 244000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/2/0/ab2b0a3857f5e67253d337682a2c511a.mp3?hdnea=exp=1796049757~acl=/api/1/1/a/b/2/0/ab2b0a3857f5e67253d337682a2c511a.mp3*~data=user_id=0,application_id=42~hmac=1c2bdfc8eaee7ababfb4a7ecfc070464ff42d234f693a7f67ea39e263adafda5"
+        },
+        {
+          "title": "From a Buick 6",
+          "track_number": 4,
+          "length_ms": 195000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/f/0/88fe479810564ec7ceaae540ce4c9e53.mp3?hdnea=exp=1796049757~acl=/api/1/1/8/8/f/0/88fe479810564ec7ceaae540ce4c9e53.mp3*~data=user_id=0,application_id=42~hmac=11434877d28b228ed0f4f09a65d783bd7e5722067d0c34fc8f19177feb1f1f7a"
+        },
+        {
+          "title": "Ballad of a Thin Man",
+          "track_number": 5,
+          "length_ms": 356000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/8/0/7f844f1cde1f317985cda3c09491c177.mp3?hdnea=exp=1796049757~acl=/api/1/1/7/f/8/0/7f844f1cde1f317985cda3c09491c177.mp3*~data=user_id=0,application_id=42~hmac=0962ff2912d17b398e60ff3995a34ee28a341faaa4cf5af9f74a8773cc7eacd3"
+        },
+        {
+          "title": "Queen Jane Approximately",
+          "track_number": 6,
+          "length_ms": 327000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/e/0/f3ea790679abd9d1f6151b93df7c7f08.mp3?hdnea=exp=1796049757~acl=/api/1/1/f/3/e/0/f3ea790679abd9d1f6151b93df7c7f08.mp3*~data=user_id=0,application_id=42~hmac=ab56acb769930c6ef4598550fe3bd928e0ea42ac7b3b6292e8304d91641479d1"
+        },
+        {
+          "title": "Highway 61 Revisited",
+          "track_number": 7,
+          "length_ms": 205000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/0/0/c704618f89967ca088f8b691970f9754.mp3?hdnea=exp=1796049757~acl=/api/1/1/c/7/0/0/c704618f89967ca088f8b691970f9754.mp3*~data=user_id=0,application_id=42~hmac=ef13d1aef3311924ef9219b7ea5f9909a04e3d7b5ba2d66e039f60982717f1e0"
+        },
+        {
+          "title": "Just Like Tom Thumb's Blues",
+          "track_number": 8,
+          "length_ms": 327000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/9/0/c49e21816ba8d8551a487a6c4aac189c.mp3?hdnea=exp=1796049757~acl=/api/1/1/c/4/9/0/c49e21816ba8d8551a487a6c4aac189c.mp3*~data=user_id=0,application_id=42~hmac=67a31d60fbf3f468edaea546e315b81644e34b694fc8719d6ce2615c46aabf75"
+        },
+        {
+          "title": "Desolation Row",
+          "track_number": 9,
+          "length_ms": 680000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/1/0/c915061e4974d8d912db9e799b7f7b93.mp3?hdnea=exp=1796049757~acl=/api/1/1/c/9/1/0/c915061e4974d8d912db9e799b7f7b93.mp3*~data=user_id=0,application_id=42~hmac=1caa932e3309d9fe04afc2b014486eef7a599560c06557f704d6fc89782bf685"
+        }
+      ]
+    },
+    {
+      "title": "Blood On The Tracks",
+      "artist": "Bob Dylan",
+      "genre": "Folk",
+      "year": 1975,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/7ee9e4f89dba0f743a6b24e428e7f6ab/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 1399868,
+      "tracks": [
+        {
+          "title": "Tangled up in Blue",
+          "track_number": 1,
+          "length_ms": 342000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/7/0/8376927487d980b52dc91592b864291f.mp3?hdnea=exp=1796049758~acl=/api/1/1/8/3/7/0/8376927487d980b52dc91592b864291f.mp3*~data=user_id=0,application_id=42~hmac=c02cc22e921c27da51bbc95999026220cfaf00fa90c7ad12beb17695e842ec4f"
+        },
+        {
+          "title": "Simple Twist of Fate",
+          "track_number": 2,
+          "length_ms": 257000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/f/0/5ef32ef5e42f124ce0df049d64bf947a.mp3?hdnea=exp=1796049758~acl=/api/1/1/5/e/f/0/5ef32ef5e42f124ce0df049d64bf947a.mp3*~data=user_id=0,application_id=42~hmac=76612a1074119fac8da53e11daf547de6816dda7f7e815074b786f0d44a7d232"
+        },
+        {
+          "title": "You're a Big Girl Now",
+          "track_number": 3,
+          "length_ms": 271000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/5/0/f6500865944de427d84864641d6a6d63.mp3?hdnea=exp=1796049758~acl=/api/1/1/f/6/5/0/f6500865944de427d84864641d6a6d63.mp3*~data=user_id=0,application_id=42~hmac=0a58a58f68dcaa1ec8ec56da40ef00a3016929f8ad16826a56402b1017c26450"
+        },
+        {
+          "title": "Idiot Wind",
+          "track_number": 4,
+          "length_ms": 469000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/0/0/030b0e4df85905e3b3a8f9ae14909f8a.mp3?hdnea=exp=1796049758~acl=/api/1/1/0/3/0/0/030b0e4df85905e3b3a8f9ae14909f8a.mp3*~data=user_id=0,application_id=42~hmac=3372b05cbd795b9dfdf9692918319e2c3834b25e06a2a44f8b42d78b8e22d317"
+        },
+        {
+          "title": "You're Gonna Make Me Lonesome When You Go",
+          "track_number": 5,
+          "length_ms": 173000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/6/0/5b623bac69878a2234351a176a15d963.mp3?hdnea=exp=1796049758~acl=/api/1/1/5/b/6/0/5b623bac69878a2234351a176a15d963.mp3*~data=user_id=0,application_id=42~hmac=a95c4fa75cf31d18c5b3022ea596fc132a7b8c78eb7a4a110d5a061fd6122da0"
+        },
+        {
+          "title": "Meet Me in the Morning",
+          "track_number": 6,
+          "length_ms": 261000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/1/0/f31ed4707d0fef520a1fa71270d5c742.mp3?hdnea=exp=1796049758~acl=/api/1/1/f/3/1/0/f31ed4707d0fef520a1fa71270d5c742.mp3*~data=user_id=0,application_id=42~hmac=d072f919bda3c46f56b72b1ad351e7bb57a7e5dec5345e297ba1b6f2cf3398c2"
+        },
+        {
+          "title": "Lily, Rosemary and the Jack of Hearts",
+          "track_number": 7,
+          "length_ms": 531000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/7/0/bd7d7bf622a23e0ae24ee1c5a2e2893a.mp3?hdnea=exp=1796049758~acl=/api/1/1/b/d/7/0/bd7d7bf622a23e0ae24ee1c5a2e2893a.mp3*~data=user_id=0,application_id=42~hmac=3753a6d7793bd338e1ebd231e3ababc5e4ddfb44065937f0f1e69be4993dbbb2"
+        },
+        {
+          "title": "If You See Her, Say Hello",
+          "track_number": 8,
+          "length_ms": 289000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/e/0/73e89eb3f2e7e1da5ce2be31d4ea334d.mp3?hdnea=exp=1796049758~acl=/api/1/1/7/3/e/0/73e89eb3f2e7e1da5ce2be31d4ea334d.mp3*~data=user_id=0,application_id=42~hmac=26068a0a48f8ed6d85879be266336b8d36f34802231036031b2a62e259e78bd0"
+        },
+        {
+          "title": "Shelter from the Storm",
+          "track_number": 9,
+          "length_ms": 302000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/b/0/99b10ddd1d6ce7a1a85037d40163f990.mp3?hdnea=exp=1796049758~acl=/api/1/1/9/9/b/0/99b10ddd1d6ce7a1a85037d40163f990.mp3*~data=user_id=0,application_id=42~hmac=6b8358a7852cdcb62418569475cf2002c5976d79eaab4b85d4689b9af236eee5"
+        },
+        {
+          "title": "Buckets of Rain",
+          "track_number": 10,
+          "length_ms": 204000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/5/0/4c5db4bd0457a18708240f418e9f6851.mp3?hdnea=exp=1796049758~acl=/api/1/1/4/c/5/0/4c5db4bd0457a18708240f418e9f6851.mp3*~data=user_id=0,application_id=42~hmac=0f60979d9ea681d9be81e05963d5558650df81a9b9fd6e79eca55b90682ae0fd"
+        }
+      ]
+    },
+    {
+      "title": "Blue",
+      "artist": "Joni Mitchell",
+      "genre": "Folk",
+      "year": 1975,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/4b88942c26d25020a0fd49a7ad304532/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 254297,
+      "tracks": [
+        {
+          "title": "All I Want",
+          "track_number": 1,
+          "length_ms": 214000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/8/0/b0882cffad3591f8272cd336c8326a75.mp3?hdnea=exp=1796049759~acl=/api/1/1/b/0/8/0/b0882cffad3591f8272cd336c8326a75.mp3*~data=user_id=0,application_id=42~hmac=fbd803cc7279c73fba7fb51e12417255b398218ddac5838ba0b541b299901d15"
+        },
+        {
+          "title": "My Old Man",
+          "track_number": 2,
+          "length_ms": 214000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/a/0/9ca0c4a4665111085c4c299d9095a50d.mp3?hdnea=exp=1796049759~acl=/api/1/1/9/c/a/0/9ca0c4a4665111085c4c299d9095a50d.mp3*~data=user_id=0,application_id=42~hmac=7ac6171d9077c875e7977c211f521fcf9ed109e5cbad3a74308139da32df8612"
+        },
+        {
+          "title": "Little Green",
+          "track_number": 3,
+          "length_ms": 207000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/c/0/4bc5272f880f0a104ac26c9166eb8400.mp3?hdnea=exp=1796049759~acl=/api/1/1/4/b/c/0/4bc5272f880f0a104ac26c9166eb8400.mp3*~data=user_id=0,application_id=42~hmac=5536f74626b62fa9379fab762c237e2f193423efe470001fdd032a2b3964e99a"
+        },
+        {
+          "title": "Carey",
+          "track_number": 4,
+          "length_ms": 182000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/0/0/6d024f826c8d067f66492fbb629c2b0b.mp3?hdnea=exp=1796049759~acl=/api/1/1/6/d/0/0/6d024f826c8d067f66492fbb629c2b0b.mp3*~data=user_id=0,application_id=42~hmac=46dd5082c26be370dc0e2f52bb2b491dbbe8432f8d9609d60a28eee7a89f0a66"
+        },
+        {
+          "title": "Blue",
+          "track_number": 5,
+          "length_ms": 177000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/5/0/385b3c5b87da81320a05c353c78105c3.mp3?hdnea=exp=1796049759~acl=/api/1/1/3/8/5/0/385b3c5b87da81320a05c353c78105c3.mp3*~data=user_id=0,application_id=42~hmac=1b84abc281e698dc7cae57eeeed9e74118ec84ea9cc092c8aff06e6f9cd5064c"
+        },
+        {
+          "title": "California",
+          "track_number": 6,
+          "length_ms": 230000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/3/0/ef369df7dd13a0e4de316ff332aa0b00.mp3?hdnea=exp=1796049759~acl=/api/1/1/e/f/3/0/ef369df7dd13a0e4de316ff332aa0b00.mp3*~data=user_id=0,application_id=42~hmac=438abfbab12710d775c24e2aa580e0bff6f5d3f64c9550c523d74186fddd40f4"
+        },
+        {
+          "title": "This Flight Tonight",
+          "track_number": 7,
+          "length_ms": 172000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/7/0/7071029e01c0570395a0261ccb1c465e.mp3?hdnea=exp=1796049759~acl=/api/1/1/7/0/7/0/7071029e01c0570395a0261ccb1c465e.mp3*~data=user_id=0,application_id=42~hmac=72b3cf36cafab456fc9b22f5d1c4645e10c42ab243d3c7ea5c7b66dcaa005dd2"
+        },
+        {
+          "title": "River",
+          "track_number": 8,
+          "length_ms": 245000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/9/0/a192b671aaab34c687c774e66ae36c2f.mp3?hdnea=exp=1796049759~acl=/api/1/1/a/1/9/0/a192b671aaab34c687c774e66ae36c2f.mp3*~data=user_id=0,application_id=42~hmac=48a35f5ad48f961c83fdaf0e9f765001c3b94a0eb5b4343f4998e1bd451f4f06"
+        },
+        {
+          "title": "A Case of You",
+          "track_number": 9,
+          "length_ms": 263000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/f/0/f8fe13531ecb163a5bb4d4f1e920e2b3.mp3?hdnea=exp=1796049759~acl=/api/1/1/f/8/f/0/f8fe13531ecb163a5bb4d4f1e920e2b3.mp3*~data=user_id=0,application_id=42~hmac=bd3954bf2ce2b4f50ac3f41d7f488041fc2ff8972bc464cb9936227b6f3ccf8a"
+        },
+        {
+          "title": "The Last Time I Saw Richard",
+          "track_number": 10,
+          "length_ms": 256000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/0/0/c50d2a9b161a562587e5b19d45663c66.mp3?hdnea=exp=1796049759~acl=/api/1/1/c/5/0/0/c50d2a9b161a562587e5b19d45663c66.mp3*~data=user_id=0,application_id=42~hmac=4e13230d5e2dea1748f43cf2fd005c140bd32f13d146e27ae22aebed2007d924"
+        }
+      ]
+    },
+    {
+      "title": "Court and Spark",
+      "artist": "Joni Mitchell",
+      "genre": "Folk",
+      "year": 1975,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/03ff6b1a13c21153fe1be0f93bfd7230/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 85834,
+      "tracks": [
+        {
+          "title": "Court and Spark",
+          "track_number": 1,
+          "length_ms": 166000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/7/0/427d05cd70dbb8045dd34d4a69d685c2.mp3?hdnea=exp=1796049760~acl=/api/1/1/4/2/7/0/427d05cd70dbb8045dd34d4a69d685c2.mp3*~data=user_id=0,application_id=42~hmac=4b7e06957b5af7fe6f02d12736d546cdd3b08f248bc01976b704cb43a977d46f"
+        },
+        {
+          "title": "Help Me",
+          "track_number": 2,
+          "length_ms": 204000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/8/0/048133e1864b89c752700ef48233a2b2.mp3?hdnea=exp=1796049760~acl=/api/1/1/0/4/8/0/048133e1864b89c752700ef48233a2b2.mp3*~data=user_id=0,application_id=42~hmac=f8881a6ace682e25e3c5c9f000c998ab7a5cc9356507005a3140676c6a51d10a"
+        },
+        {
+          "title": "Free Man in Paris",
+          "track_number": 3,
+          "length_ms": 183000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/d/0/c6ded00d6b133d917eb052082ade55e2.mp3?hdnea=exp=1796049760~acl=/api/1/1/c/6/d/0/c6ded00d6b133d917eb052082ade55e2.mp3*~data=user_id=0,application_id=42~hmac=d32d111d1b1b7b38d045701fee7f5158d5dbad2e8421849eb5d5db0d93ec404c"
+        },
+        {
+          "title": "People's Parties",
+          "track_number": 4,
+          "length_ms": 135000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/2/0/092ba64893a45953882c3417d2443447.mp3?hdnea=exp=1796049760~acl=/api/1/1/0/9/2/0/092ba64893a45953882c3417d2443447.mp3*~data=user_id=0,application_id=42~hmac=efc2859d7565ec3f55ddf3f3e794686211cdcdc78d70bd1b7ffae8ec6cedbbf5"
+        },
+        {
+          "title": "The Same Situation",
+          "track_number": 5,
+          "length_ms": 177000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/4/0/584d24ea427ec7691bfdcbc8bd0f302c.mp3?hdnea=exp=1796049760~acl=/api/1/1/5/8/4/0/584d24ea427ec7691bfdcbc8bd0f302c.mp3*~data=user_id=0,application_id=42~hmac=1aa661f61d82994cec5529291b0e65fee96e389c907ac4e806158f999e6c11e0"
+        },
+        {
+          "title": "Car on a Hill",
+          "track_number": 6,
+          "length_ms": 182000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/4/6/0/746bc25e0e251b876144f69938585884.mp3?hdnea=exp=1796049760~acl=/api/1/1/7/4/6/0/746bc25e0e251b876144f69938585884.mp3*~data=user_id=0,application_id=42~hmac=21ab4185ccde006b00cca9f5f1802aaea372d92e446b1c0d2b768cc16fd53e9e"
+        },
+        {
+          "title": "Down to You",
+          "track_number": 7,
+          "length_ms": 338000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/e/0/4fee07c63cbf339512e4ff5db712480a.mp3?hdnea=exp=1796049760~acl=/api/1/1/4/f/e/0/4fee07c63cbf339512e4ff5db712480a.mp3*~data=user_id=0,application_id=42~hmac=2be4601a3eb4fd41cee76dbececdeb3f266b23faa92b6a5e2032f32b5a54491a"
+        },
+        {
+          "title": "Just Like This Train",
+          "track_number": 8,
+          "length_ms": 264000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/4/0/3f4dcad43c6606f2f95a26ad40b60e62.mp3?hdnea=exp=1796049760~acl=/api/1/1/3/f/4/0/3f4dcad43c6606f2f95a26ad40b60e62.mp3*~data=user_id=0,application_id=42~hmac=62ba6f9272c68eabda344ed9bf761d59ff2db8de6a661b87bca406c415d274b3"
+        },
+        {
+          "title": "Raised on Robbery",
+          "track_number": 9,
+          "length_ms": 187000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/8/0/1a85ac681159b1c4aab34baee9f84e7f.mp3?hdnea=exp=1796049760~acl=/api/1/1/1/a/8/0/1a85ac681159b1c4aab34baee9f84e7f.mp3*~data=user_id=0,application_id=42~hmac=d6caea5244e9bd227ceffb33def7eea3e6f794bf2325fa51db80164bd28ae858"
+        },
+        {
+          "title": "Trouble Child",
+          "track_number": 10,
+          "length_ms": 240000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/1/0/931f52a60c2c14e3e6cda76ecaf953e4.mp3?hdnea=exp=1796049760~acl=/api/1/1/9/3/1/0/931f52a60c2c14e3e6cda76ecaf953e4.mp3*~data=user_id=0,application_id=42~hmac=7a67f0fb55e1d46939d73bd3b47880547743de087c687bd75aef971d61423b45"
+        },
+        {
+          "title": "Twisted",
+          "track_number": 11,
+          "length_ms": 141000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/3/0/913ceb8f64dc87da3bfbda51c1711d44.mp3?hdnea=exp=1796049760~acl=/api/1/1/9/1/3/0/913ceb8f64dc87da3bfbda51c1711d44.mp3*~data=user_id=0,application_id=42~hmac=522928c14e647656ef6d1d6437f8c2d0fc74885346cc1bdff4babbbd4cbdad16"
+        }
+      ]
+    },
+    {
+      "title": "Divenire",
+      "artist": "Ludovico Einaudi",
+      "genre": "Classical",
+      "year": 2007,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/4cd46c3f13ed65c5e4bc4a31a41ed3fd/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 118633,
+      "tracks": [
+        {
+          "title": "Uno",
+          "track_number": 1,
+          "length_ms": 227000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/d/0/8bd0662d3a015024cdd5552a84017403.mp3?hdnea=exp=1796049761~acl=/api/1/1/8/b/d/0/8bd0662d3a015024cdd5552a84017403.mp3*~data=user_id=0,application_id=42~hmac=496f4f2922ab08be70610820934b56e85b5a77eec78a21db760700272859b227"
+        },
+        {
+          "title": "Divenire",
+          "track_number": 2,
+          "length_ms": 402000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/1/0/1c1107d77103d33e9641aaf3d0cd35d8.mp3?hdnea=exp=1796049761~acl=/api/1/1/1/c/1/0/1c1107d77103d33e9641aaf3d0cd35d8.mp3*~data=user_id=0,application_id=42~hmac=96a1a19a947b833f5665848587d84389aa280900fbde0b04dd5b1197e3310fc3"
+        },
+        {
+          "title": "Monday",
+          "track_number": 3,
+          "length_ms": 355000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/4/0/fc4285bef115827fa929e5e5bb278dad.mp3?hdnea=exp=1796049761~acl=/api/1/1/f/c/4/0/fc4285bef115827fa929e5e5bb278dad.mp3*~data=user_id=0,application_id=42~hmac=5c7c0a572b650d23c6eecc3b11d0fc8735d03a39e12b8f76f9eaf0bd1775eaf2"
+        },
+        {
+          "title": "Andare",
+          "track_number": 4,
+          "length_ms": 417000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/c/0/06c65224b2811a48d1afad202f32eef2.mp3?hdnea=exp=1796049761~acl=/api/1/1/0/6/c/0/06c65224b2811a48d1afad202f32eef2.mp3*~data=user_id=0,application_id=42~hmac=936bd765895b3330368d892564fce4fbab3adccd62e155c3b38bacc564f6e797"
+        },
+        {
+          "title": "Rose",
+          "track_number": 5,
+          "length_ms": 256000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/9/0/6b997f9a83ddf7b3d2f5861495a2c44e.mp3?hdnea=exp=1796049761~acl=/api/1/1/6/b/9/0/6b997f9a83ddf7b3d2f5861495a2c44e.mp3*~data=user_id=0,application_id=42~hmac=d4e94b485165d4e13af0e39fb92cf1e31f3a110d5178c50fd0d90c202c783b0f"
+        },
+        {
+          "title": "Primavera",
+          "track_number": 6,
+          "length_ms": 442000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/1/0/a213e2d8d2301ac313a2ca8803bcb958.mp3?hdnea=exp=1796049761~acl=/api/1/1/a/2/1/0/a213e2d8d2301ac313a2ca8803bcb958.mp3*~data=user_id=0,application_id=42~hmac=193fbeef78e68354a42bd9d00c739dab4c3542d1addad40436c379f1365f71a1"
+        },
+        {
+          "title": "Oltremare",
+          "track_number": 7,
+          "length_ms": 660000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/0/0/7502df5b86b8e10113d2fe8aba6045bc.mp3?hdnea=exp=1796049761~acl=/api/1/1/7/5/0/0/7502df5b86b8e10113d2fe8aba6045bc.mp3*~data=user_id=0,application_id=42~hmac=776ea503a314d0ae663f74ad285acc66fe933deb63522fc6f16e3982295f9098"
+        },
+        {
+          "title": "L'Origine Nascosta",
+          "track_number": 8,
+          "length_ms": 191000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/f/0/99f62c891135e8fda559c2ae467f3acf.mp3?hdnea=exp=1796049761~acl=/api/1/1/9/9/f/0/99f62c891135e8fda559c2ae467f3acf.mp3*~data=user_id=0,application_id=42~hmac=925e19590d32ac294a2df7f43b9f25c9e443217ab82d0885d0b35f33aba7fce6"
+        },
+        {
+          "title": "Fly",
+          "track_number": 9,
+          "length_ms": 278000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/a/0/d4a4825df69c4f9a94e6bab6ec8a02bb.mp3?hdnea=exp=1796049761~acl=/api/1/1/d/4/a/0/d4a4825df69c4f9a94e6bab6ec8a02bb.mp3*~data=user_id=0,application_id=42~hmac=0fa492f97500f6d0fa397e3367974c34063bca1d470d41bd4000c53fe9444965"
+        },
+        {
+          "title": "Ascolta",
+          "track_number": 10,
+          "length_ms": 288000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/7/0/3d770ebaffcdeb12c83b9432ed94eb8c.mp3?hdnea=exp=1796049761~acl=/api/1/1/3/d/7/0/3d770ebaffcdeb12c83b9432ed94eb8c.mp3*~data=user_id=0,application_id=42~hmac=03f6da239a5a23828b3d6b5b0c85f6aa542e8eef2a2d06653020a1e35b89e898"
+        },
+        {
+          "title": "Ritornare",
+          "track_number": 11,
+          "length_ms": 532000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/c/0/4ac1b0411a068cb038208ad3de08e1eb.mp3?hdnea=exp=1796049761~acl=/api/1/1/4/a/c/0/4ac1b0411a068cb038208ad3de08e1eb.mp3*~data=user_id=0,application_id=42~hmac=4dc051ece8031d9581a908401f82efb056d14c9cafe1edc08402f3b05ee44068"
+        },
+        {
+          "title": "Svanire",
+          "track_number": 12,
+          "length_ms": 448000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/f/0/8af885f0ec9cb3bec5cb189050b12c78.mp3?hdnea=exp=1796049761~acl=/api/1/1/8/a/f/0/8af885f0ec9cb3bec5cb189050b12c78.mp3*~data=user_id=0,application_id=42~hmac=788c47153b85632ea01a997f91fe3d5e9b98956237a3ff043ffca78febf2bc55"
+        }
+      ]
+    },
+    {
+      "title": "Una Mattina",
+      "artist": "Ludovico Einaudi",
+      "genre": "Classical",
+      "year": 2007,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/dc1454f47d39378102179d8470474e6c/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 2267671,
+      "tracks": [
+        {
+          "title": "Einaudi: Una Mattina",
+          "track_number": 1,
+          "length_ms": 203000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/4/0/80415d8e5867a9f7d5f6d0cbe373633d.mp3?hdnea=exp=1796049762~acl=/api/1/1/8/0/4/0/80415d8e5867a9f7d5f6d0cbe373633d.mp3*~data=user_id=0,application_id=42~hmac=c1f3f0cfe260e643c3ddce14dd44d333d6f9c8622167ecdc49b3d982d095961e"
+        },
+        {
+          "title": "Einaudi: Ora",
+          "track_number": 2,
+          "length_ms": 473000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/0/0/75048efdb72ac21b178b3959c42bb633.mp3?hdnea=exp=1796049762~acl=/api/1/1/7/5/0/0/75048efdb72ac21b178b3959c42bb633.mp3*~data=user_id=0,application_id=42~hmac=159ea68537556a1705905e444b8e640339c120d9364d4abf8c21870c595b9b35"
+        },
+        {
+          "title": "Einaudi: Resta Con Me",
+          "track_number": 3,
+          "length_ms": 295000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/7/0/2c70900f3276181ae2bc8a0fcfee95ce.mp3?hdnea=exp=1796049762~acl=/api/1/1/2/c/7/0/2c70900f3276181ae2bc8a0fcfee95ce.mp3*~data=user_id=0,application_id=42~hmac=4c83575867290c055daeb074c6778102987057e2da59fec29e5f7b928cb74430"
+        },
+        {
+          "title": "Einaudi: Leo",
+          "track_number": 4,
+          "length_ms": 309000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/0/0/6605980821e9e5bfcfd902dcab2692bd.mp3?hdnea=exp=1796049762~acl=/api/1/1/6/6/0/0/6605980821e9e5bfcfd902dcab2692bd.mp3*~data=user_id=0,application_id=42~hmac=364a949bc47cb57bffcc0bf19d4ef1584214bebbd93e2031ffafdd0873d267bb"
+        },
+        {
+          "title": "Einaudi: A Fuoco",
+          "track_number": 5,
+          "length_ms": 270000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/2/0/ed237ea97d0f6d9f9ca72dc92517a2e4.mp3?hdnea=exp=1796049762~acl=/api/1/1/e/d/2/0/ed237ea97d0f6d9f9ca72dc92517a2e4.mp3*~data=user_id=0,application_id=42~hmac=f740611d3485bf457f6b64cac1c584b038183fbce4b3c184412a0212f1815c03"
+        },
+        {
+          "title": "Einaudi: Dolce Droga",
+          "track_number": 6,
+          "length_ms": 217000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/4/0/c741b6503ae4bd34af0f56919c8f3e25.mp3?hdnea=exp=1796049762~acl=/api/1/1/c/7/4/0/c741b6503ae4bd34af0f56919c8f3e25.mp3*~data=user_id=0,application_id=42~hmac=d2fbb0f029fa6e439806139f9882207f06ef592bfe2bc9778adfd7797fc00196"
+        },
+        {
+          "title": "Einaudi: Dietro Casa",
+          "track_number": 7,
+          "length_ms": 229000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/2/0/0224a1f8dffb18cbfe3e1a64ea67e106.mp3?hdnea=exp=1796049762~acl=/api/1/1/0/2/2/0/0224a1f8dffb18cbfe3e1a64ea67e106.mp3*~data=user_id=0,application_id=42~hmac=cb959105c63fa65d8eb71542a57eb2b8b757d46f68a123a65ae1ca702fc68866"
+        },
+        {
+          "title": "Einaudi: Come Un Fiore",
+          "track_number": 8,
+          "length_ms": 268000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/7/0/67735537a2da4c7bb06fa3ba2f886fbe.mp3?hdnea=exp=1796049762~acl=/api/1/1/6/7/7/0/67735537a2da4c7bb06fa3ba2f886fbe.mp3*~data=user_id=0,application_id=42~hmac=f97de60257bb7ad1cc80b70caac82f5cd9b8e6a0a8fae8b4a688dfd54de49703"
+        },
+        {
+          "title": "Einaudi: DNA",
+          "track_number": 9,
+          "length_ms": 220000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/e/0/35ee745023d8ec325c3ae2a0073b5738.mp3?hdnea=exp=1796049762~acl=/api/1/1/3/5/e/0/35ee745023d8ec325c3ae2a0073b5738.mp3*~data=user_id=0,application_id=42~hmac=3444410c6a7aba86327ef5db565883333a9c19984fc3799db3e8fdd47a495f90"
+        },
+        {
+          "title": "Einaudi: Nuvole Nere",
+          "track_number": 10,
+          "length_ms": 304000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/b/0/d6b5a70f9268ceb202808d7201db6010.mp3?hdnea=exp=1796049762~acl=/api/1/1/d/6/b/0/d6b5a70f9268ceb202808d7201db6010.mp3*~data=user_id=0,application_id=42~hmac=3503c7c16bca2ee5398380350f58063427a494dfb66445d4c1d392dbc9b0702d"
+        },
+        {
+          "title": "Einaudi: Questa Volta",
+          "track_number": 11,
+          "length_ms": 276000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/1/0/2e1ef038808b9d4cac4f8dde27e41b37.mp3?hdnea=exp=1796049762~acl=/api/1/1/2/e/1/0/2e1ef038808b9d4cac4f8dde27e41b37.mp3*~data=user_id=0,application_id=42~hmac=b6e1358b95153c4121d9b135be9c4f802156dee059491776498d61c83ab327de"
+        },
+        {
+          "title": "Einaudi: Nuvole Bianche",
+          "track_number": 12,
+          "length_ms": 360000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/2/0/e02280f752c0e6a458fe3582c4a17186.mp3?hdnea=exp=1796049762~acl=/api/1/1/e/0/2/0/e02280f752c0e6a458fe3582c4a17186.mp3*~data=user_id=0,application_id=42~hmac=a5d456bda695f2eaba19d544371702cf1597c87e23f4675bde770776da4645cd"
+        },
+        {
+          "title": "Einaudi: Ancora",
+          "track_number": 13,
+          "length_ms": 729000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/f/0/11fe343fb8478946d5ff237b8ace1721.mp3?hdnea=exp=1796049762~acl=/api/1/1/1/1/f/0/11fe343fb8478946d5ff237b8ace1721.mp3*~data=user_id=0,application_id=42~hmac=50f508115d0b28fedf66e896dce881fe3cd5eb7a92cfbcb35618b425d1bd5b9a"
+        }
+      ]
+    },
+    {
+      "title": "Six Evolutions - Bach: Cello Suites",
+      "artist": "Yo-Yo Ma",
+      "genre": "Classical",
+      "year": 2018,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/8b69cdda334c287b93acb0aefad12b0d/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 65749212,
+      "tracks": [
+        {
+          "title": "Unaccompanied Cello Suite No. 1 in G major, BWV 1007: I. Pr\u00e9lude",
+          "track_number": 1,
+          "length_ms": 150000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/7/0/007a7e7021edf515f754b339fe8729cb.mp3?hdnea=exp=1796049763~acl=/api/1/1/0/0/7/0/007a7e7021edf515f754b339fe8729cb.mp3*~data=user_id=0,application_id=42~hmac=b934c6d2bb8bba3dc6ccb2f1dd20d0618b457e03ed057e0cdda3dbf499bd410c"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 1 in G major, BWV 1007: II. Allemande",
+          "track_number": 2,
+          "length_ms": 255000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/d/0/d5d51cc42167f9de9d4972d30c7fb155.mp3?hdnea=exp=1796049763~acl=/api/1/1/d/5/d/0/d5d51cc42167f9de9d4972d30c7fb155.mp3*~data=user_id=0,application_id=42~hmac=00022d69a9a9a7b0236e53cf90fffcc4046967b63afcb8160bf0722850388f9f"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 1 in G major, BWV 1007: III. Courante",
+          "track_number": 3,
+          "length_ms": 154000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/b/0/f9b7c31f805dbc8c19fcea4925211515.mp3?hdnea=exp=1796049763~acl=/api/1/1/f/9/b/0/f9b7c31f805dbc8c19fcea4925211515.mp3*~data=user_id=0,application_id=42~hmac=887cf1eaa1f5dc83efba11aa9f442ee60a0a4672a4ce85f6c6018915e68d11a8"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 1 in G major, BWV 1007: IV. Sarabande",
+          "track_number": 4,
+          "length_ms": 150000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/4/0/e64d1f2268ab487191041808b9b02893.mp3?hdnea=exp=1796049763~acl=/api/1/1/e/6/4/0/e64d1f2268ab487191041808b9b02893.mp3*~data=user_id=0,application_id=42~hmac=e9b336d7e079373920387652ab37d7864c6b2bec0533518b82e86e0359a35516"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 1 in G major, BWV 1007: V. Menuets I & II",
+          "track_number": 5,
+          "length_ms": 207000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/a/0/24a848155adf206f8647ff6e7d22dc61.mp3?hdnea=exp=1796049763~acl=/api/1/1/2/4/a/0/24a848155adf206f8647ff6e7d22dc61.mp3*~data=user_id=0,application_id=42~hmac=0d4ee67488b603bf257ad06a37b45f58b854260203899fdd116ad9bc5e24ba70"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 1 in G major, BWV 1007: VI. Gigue",
+          "track_number": 6,
+          "length_ms": 114000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/7/0/cb7b169006f462bc73ef2a6ef4bd96a1.mp3?hdnea=exp=1796049763~acl=/api/1/1/c/b/7/0/cb7b169006f462bc73ef2a6ef4bd96a1.mp3*~data=user_id=0,application_id=42~hmac=d9fa89163be7c55f4aab87ff735e21d112d36738cb987fbc38ab7b7c37cffb71"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 2 in D Minor, BWV 1008: I. Pr\u00e9lude",
+          "track_number": 7,
+          "length_ms": 252000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/2/0/0728f5dd7a96c373c97a41015108b4be.mp3?hdnea=exp=1796049763~acl=/api/1/1/0/7/2/0/0728f5dd7a96c373c97a41015108b4be.mp3*~data=user_id=0,application_id=42~hmac=1a036d793d422e2f502087c5a647dcbdd3f87465694dffb53cf97c56e591f971"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 2 in D Minor, BWV 1008: II. Allemande",
+          "track_number": 8,
+          "length_ms": 207000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/5/0/3b53b1c07a88dbc2e4f3e0cfa92fdb62.mp3?hdnea=exp=1796049763~acl=/api/1/1/3/b/5/0/3b53b1c07a88dbc2e4f3e0cfa92fdb62.mp3*~data=user_id=0,application_id=42~hmac=1d0123348e4a7fe1a221393056d6033b0fb03e254f9319fbc09114a07aa66369"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 2 in D Minor, BWV 1008: III. Courante",
+          "track_number": 9,
+          "length_ms": 108000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/b/0/09ba2198603fa5557df58d69e1cf52ee.mp3?hdnea=exp=1796049763~acl=/api/1/1/0/9/b/0/09ba2198603fa5557df58d69e1cf52ee.mp3*~data=user_id=0,application_id=42~hmac=cc3af724d0e99f8e4accbf6a40168777a5aad715197aa499229105deb385f583"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 2 in D Minor, BWV 1008: IV. Sarabande",
+          "track_number": 10,
+          "length_ms": 247000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/5/0/b854b2ac2713dfac3e40ce7c9bd1bb86.mp3?hdnea=exp=1796049763~acl=/api/1/1/b/8/5/0/b854b2ac2713dfac3e40ce7c9bd1bb86.mp3*~data=user_id=0,application_id=42~hmac=602444b3c81e23ad8bee15db6ede3483d778cedbde959edb413fba49e104d13a"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 2 in D Minor, BWV 1008: V. Menuets I & II",
+          "track_number": 11,
+          "length_ms": 181000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/1/0/761fb2da29000d31af5cfca93b20e115.mp3?hdnea=exp=1796049763~acl=/api/1/1/7/6/1/0/761fb2da29000d31af5cfca93b20e115.mp3*~data=user_id=0,application_id=42~hmac=50522c9042be4a20f3c693f793f915863749862d8a0f57fec79aa033a0769eb7"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 2 in D Minor, BWV 1008: VI. Gigue",
+          "track_number": 12,
+          "length_ms": 143000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/1/0/c217a0eab98e47f0ef52671977aa591c.mp3?hdnea=exp=1796049763~acl=/api/1/1/c/2/1/0/c217a0eab98e47f0ef52671977aa591c.mp3*~data=user_id=0,application_id=42~hmac=e8a8fa35fc6e9f5874b64aa74d7db066e162a5473cf13b16d1e613dab26688af"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: I. Pr\u00e9lude",
+          "track_number": 13,
+          "length_ms": 197000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/c/0/35c705e1d6bac25c3f4c802dfdfbc7dd.mp3?hdnea=exp=1796049763~acl=/api/1/1/3/5/c/0/35c705e1d6bac25c3f4c802dfdfbc7dd.mp3*~data=user_id=0,application_id=42~hmac=bfe8752bb87f469b4c253e6e040b47642d5320787cbb8eef9427474ac483eb5a"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: II. Allemande",
+          "track_number": 14,
+          "length_ms": 224000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/8/0/788de8802a4ffa3fec836831aa663984.mp3?hdnea=exp=1796049763~acl=/api/1/1/7/8/8/0/788de8802a4ffa3fec836831aa663984.mp3*~data=user_id=0,application_id=42~hmac=024fba53780ff49144ffec237499c848b8c334372f8c3a841f7752b82bea1cdf"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: III. Courante",
+          "track_number": 15,
+          "length_ms": 188000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/a/0/2aa4c1a2dd34b3cd9b898e31f21869ae.mp3?hdnea=exp=1796049763~acl=/api/1/1/2/a/a/0/2aa4c1a2dd34b3cd9b898e31f21869ae.mp3*~data=user_id=0,application_id=42~hmac=0c8b2059192d244294c7930f6de3daffea14589a43420858144e25c35a2aced4"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: IV. Sarabande",
+          "track_number": 16,
+          "length_ms": 216000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/6/0/dc68fa72ec58ba9c3296a2e57671f693.mp3?hdnea=exp=1796049763~acl=/api/1/1/d/c/6/0/dc68fa72ec58ba9c3296a2e57671f693.mp3*~data=user_id=0,application_id=42~hmac=05764ad1dc6ce8a0c3e1763b2e27fe36aefe1bfd1f5d6f9ad31cf51e90e84ade"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: V. Bourr\u00e9es I & II",
+          "track_number": 17,
+          "length_ms": 219000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/f/0/48fc6a6a6e43a9d6c5056ee8d8ce30cd.mp3?hdnea=exp=1796049763~acl=/api/1/1/4/8/f/0/48fc6a6a6e43a9d6c5056ee8d8ce30cd.mp3*~data=user_id=0,application_id=42~hmac=6be1df3f2743404b42d6572a2cf7ced387b3585fb3133789ae1590ac9a366641"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 3 in C Major, BWV 1009: VI. Gigue",
+          "track_number": 18,
+          "length_ms": 177000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/6/0/e1654343a22682b14d17431f4167d6cd.mp3?hdnea=exp=1796049763~acl=/api/1/1/e/1/6/0/e1654343a22682b14d17431f4167d6cd.mp3*~data=user_id=0,application_id=42~hmac=06a37a12e5869baf80093dce9d71e235e4624c1644a76fe7860c312e67f9adf2"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 4 in E-Flat Major, BWV 1010: I. Pr\u00e9lude",
+          "track_number": 19,
+          "length_ms": 292000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/d/0/24d943d4a3274f90046ed701ff982b68.mp3?hdnea=exp=1796049763~acl=/api/1/1/2/4/d/0/24d943d4a3274f90046ed701ff982b68.mp3*~data=user_id=0,application_id=42~hmac=7ff076e398738fec718473cc52dac156afc8ca981308fe585abcde3e3c98e0d0"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 4 in E-Flat Major, BWV 1010: II. Allemande",
+          "track_number": 20,
+          "length_ms": 263000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/8/0/bb8ec916df9a6aaec9d2c15bab0e8a6a.mp3?hdnea=exp=1796049763~acl=/api/1/1/b/b/8/0/bb8ec916df9a6aaec9d2c15bab0e8a6a.mp3*~data=user_id=0,application_id=42~hmac=e42166dedc68aeff962802ecc3956d2bf737bfbf39883ffd2861ca1945adedba"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 4 in E-Flat Major, BWV 1010: III. Courante",
+          "track_number": 21,
+          "length_ms": 231000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/9/0/359aaef0e38b3828b64d50c04cd2986e.mp3?hdnea=exp=1796049763~acl=/api/1/1/3/5/9/0/359aaef0e38b3828b64d50c04cd2986e.mp3*~data=user_id=0,application_id=42~hmac=9b4a5ef61e3d93218ebfcdcbd8cf567343ad81c9ad6b7fd47bb5910b44ffffc2"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 4 in E-Flat Major, BWV 1010: IV. Sarabande",
+          "track_number": 22,
+          "length_ms": 248000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/6/0/bc62c350f172480231582a739e60c256.mp3?hdnea=exp=1796049763~acl=/api/1/1/b/c/6/0/bc62c350f172480231582a739e60c256.mp3*~data=user_id=0,application_id=42~hmac=1a2621dcef4c09f79ea4beef350876dcb3e377c1d9838f6271289b736da1dd0f"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 4 in E-Flat Major, BWV 1010: V. Bourr\u00e9es I & II",
+          "track_number": 23,
+          "length_ms": 296000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/a/0/10a02dec934c7a4274126ffbb30a1cc7.mp3?hdnea=exp=1796049763~acl=/api/1/1/1/0/a/0/10a02dec934c7a4274126ffbb30a1cc7.mp3*~data=user_id=0,application_id=42~hmac=b99f5e4d480fd9e827bc8d7d9cde6e7dc1af8f2f13b362eeb7b6a50e6607a958"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 4 in E-Flat Major, BWV 1010: VI. Gigue",
+          "track_number": 24,
+          "length_ms": 177000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/e/0/b9ece41beb8b98ad7c62eb1d7c3df892.mp3?hdnea=exp=1796049763~acl=/api/1/1/b/9/e/0/b9ece41beb8b98ad7c62eb1d7c3df892.mp3*~data=user_id=0,application_id=42~hmac=98b5dc602a8ad4c78098e03c8c27d6430fdbce8354af6452fa5a842c19db482e"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 5 in C Minor, BWV 1011: I. Pr\u00e9lude",
+          "track_number": 25,
+          "length_ms": 397000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/a/0/e6a8659210743d27193031f56ac43f4b.mp3?hdnea=exp=1796049763~acl=/api/1/1/e/6/a/0/e6a8659210743d27193031f56ac43f4b.mp3*~data=user_id=0,application_id=42~hmac=12629b3471ae9d8d463470a3174380d212a6126a4f2fe3e544a94f2148eb8af8"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 5 in C Minor, BWV 1011: II. Allemande",
+          "track_number": 26,
+          "length_ms": 346000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/8/0/8e867411f9921bb0ba6d52a56a81b6e2.mp3?hdnea=exp=1796049763~acl=/api/1/1/8/e/8/0/8e867411f9921bb0ba6d52a56a81b6e2.mp3*~data=user_id=0,application_id=42~hmac=90a0b7cc08a82cad962895272dabab521c295e81a88a3f750e4fc3f3bf37ac19"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 5 in C Minor, BWV 1011: III. Courante",
+          "track_number": 27,
+          "length_ms": 128000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/1/0/5f1831c31969d77519fa68a56691e9a1.mp3?hdnea=exp=1796049763~acl=/api/1/1/5/f/1/0/5f1831c31969d77519fa68a56691e9a1.mp3*~data=user_id=0,application_id=42~hmac=9be47e2412120e06a740b254b772972e75f58a89433fce9e46378b18bb7c9de6"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 5 in C Minor, BWV 1011: IV. Sarabande",
+          "track_number": 28,
+          "length_ms": 190000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/f/0/50f5d76bfb9c61d7db2322adf80ac66b.mp3?hdnea=exp=1796049763~acl=/api/1/1/5/0/f/0/50f5d76bfb9c61d7db2322adf80ac66b.mp3*~data=user_id=0,application_id=42~hmac=f75821c9344d79823c48172f61a3c6f9479eecee002d53ee03f7ad33fbff250d"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 5 in C Minor, BWV 1011: V. Gavottes I & II",
+          "track_number": 29,
+          "length_ms": 268000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/e/0/80e2243356df5ce336111a19c468416b.mp3?hdnea=exp=1796049763~acl=/api/1/1/8/0/e/0/80e2243356df5ce336111a19c468416b.mp3*~data=user_id=0,application_id=42~hmac=1c69cad7f1fdb4a02e2cf04951d9fbcacda60d2ba349070abd99cbb36878b147"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 5 in C Minor, BWV 1011: VI. Gigue",
+          "track_number": 30,
+          "length_ms": 163000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/5/0/9c5d8db819ff17a7c0f173045424a4f5.mp3?hdnea=exp=1796049763~acl=/api/1/1/9/c/5/0/9c5d8db819ff17a7c0f173045424a4f5.mp3*~data=user_id=0,application_id=42~hmac=53983758bcdcb1b7508da3999d1284090f3465bf6aafdcf98afedbd0a0da590a"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 6 in D Major, BWV 1012: I. Pr\u00e9lude",
+          "track_number": 31,
+          "length_ms": 284000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/f/0/1cf0bb56883940c7e30cd67c9b89376d.mp3?hdnea=exp=1796049763~acl=/api/1/1/1/c/f/0/1cf0bb56883940c7e30cd67c9b89376d.mp3*~data=user_id=0,application_id=42~hmac=b5a078d932e6450d43fb1f3642ebf4d23c589d991754e6e39d4441a0208e1ec8"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 6 in D Major, BWV 1012: II. Allemande",
+          "track_number": 32,
+          "length_ms": 399000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/b/0/06b5d5a9a8519a4e53750d9517c1bf8b.mp3?hdnea=exp=1796049763~acl=/api/1/1/0/6/b/0/06b5d5a9a8519a4e53750d9517c1bf8b.mp3*~data=user_id=0,application_id=42~hmac=c8edb010c9df823d5f907c8fd9b847d9c7e4a75296cc260839cd04e63dc07f56"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 6 in D Major, BWV 1012: III. Courante",
+          "track_number": 33,
+          "length_ms": 231000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/b/0/b3be8264149b0ddad8d572461a4db391.mp3?hdnea=exp=1796049763~acl=/api/1/1/b/3/b/0/b3be8264149b0ddad8d572461a4db391.mp3*~data=user_id=0,application_id=42~hmac=e4f79790ff72ce070cdd519b3dff8b6d6dd3310aa2e69ac2bd62e86f373cbb15"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 6 in D Major, BWV 1012: IV. Sarabande",
+          "track_number": 34,
+          "length_ms": 240000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/2/0/9d2735a878533d51eb8178a11de9b195.mp3?hdnea=exp=1796049763~acl=/api/1/1/9/d/2/0/9d2735a878533d51eb8178a11de9b195.mp3*~data=user_id=0,application_id=42~hmac=d444a1b5cd1cc186d6bda5d67d719939b137b36788c09f0423860d67bbb105e2"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 6 in D Major, BWV 1012: V. Gavottes I & II",
+          "track_number": 35,
+          "length_ms": 218000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/9/0/0e94bfa5e3914b4d1209c87e22ca0d16.mp3?hdnea=exp=1796049763~acl=/api/1/1/0/e/9/0/0e94bfa5e3914b4d1209c87e22ca0d16.mp3*~data=user_id=0,application_id=42~hmac=e796f26ff3b050c54f47e86aedc372748b07fb44c364e345617ef00d6e553106"
+        },
+        {
+          "title": "Unaccompanied Cello Suite No. 6 in D Major, BWV 1012: VI. Gigue",
+          "track_number": 36,
+          "length_ms": 225000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/0/0/54023edd96716eb19beb1e978e67ba32.mp3?hdnea=exp=1796049763~acl=/api/1/1/5/4/0/0/54023edd96716eb19beb1e978e67ba32.mp3*~data=user_id=0,application_id=42~hmac=4845feea8493f45a1e36f5ee8e3811cb58dceadbe0cf9643931704a3ba28f000"
+        }
+      ]
+    },
+    {
+      "title": "Live At The Regal",
+      "artist": "B.B. King",
+      "genre": "Blues",
+      "year": 1997,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/dfeda711f6f9d7eeffdb45923fe4d96d/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 239674,
+      "tracks": [
+        {
+          "title": "Every Day I Have The Blues (Live At The Regal Theater, Chicago, 1964)",
+          "track_number": 1,
+          "length_ms": 189000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/5/0/a85e9604d78b5cd65a98469aef6fbc1f.mp3?hdnea=exp=1796049764~acl=/api/1/1/a/8/5/0/a85e9604d78b5cd65a98469aef6fbc1f.mp3*~data=user_id=0,application_id=42~hmac=2e20c30827538b4ebab5b16209ac8227a7a515ec2e609cc514c34ecdd7517ce1"
+        },
+        {
+          "title": "Sweet Little Angel (Live At The Regal Theater, Chicago, 1964)",
+          "track_number": 2,
+          "length_ms": 249000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/1/0/f4184080f55f6a19ebe2030da3a95258.mp3?hdnea=exp=1796049764~acl=/api/1/1/f/4/1/0/f4184080f55f6a19ebe2030da3a95258.mp3*~data=user_id=0,application_id=42~hmac=a778be4511bfe36ed70ab459b76a89d241941430e1e589c2deecf2646f99a4c8"
+        },
+        {
+          "title": "It's My Own Fault",
+          "track_number": 3,
+          "length_ms": 189000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/2/0/49214a72bdbaa5917e6efd6559c28d0d.mp3?hdnea=exp=1796049764~acl=/api/1/1/4/9/2/0/49214a72bdbaa5917e6efd6559c28d0d.mp3*~data=user_id=0,application_id=42~hmac=79a9cfe8e12cb79172d6b030d6748526e7cfb317cf98705c7748150a4b5018e8"
+        },
+        {
+          "title": "How Blue Can You Get?",
+          "track_number": 4,
+          "length_ms": 215000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/3/0/d538adc4f2c17bbd1a5a575fc38472ef.mp3?hdnea=exp=1796049764~acl=/api/1/1/d/5/3/0/d538adc4f2c17bbd1a5a575fc38472ef.mp3*~data=user_id=0,application_id=42~hmac=38bb7caa8d4b8f30b9a3aaa2ceee2c8b913699e69023c565167cada8dfa4e424"
+        },
+        {
+          "title": "Please Love Me (Live At The Regal Theater, Chicago, 1964)",
+          "track_number": 5,
+          "length_ms": 179000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/5/0/cf50e6cad7907bc043a1b129e93c0548.mp3?hdnea=exp=1796049764~acl=/api/1/1/c/f/5/0/cf50e6cad7907bc043a1b129e93c0548.mp3*~data=user_id=0,application_id=42~hmac=c36a3d812573def458fee58618525bc99d1c27e6b8625ec3245a6f3e2beb8043"
+        },
+        {
+          "title": "You Upset Me Baby",
+          "track_number": 6,
+          "length_ms": 159000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/3/0/f2390ef96cd535b44b04b0b5f2a28bc3.mp3?hdnea=exp=1796049764~acl=/api/1/1/f/2/3/0/f2390ef96cd535b44b04b0b5f2a28bc3.mp3*~data=user_id=0,application_id=42~hmac=2f0c734ee7c6665c8a41d3a7880a43148feeb4c5d522b2467c5d70dcc8a83586"
+        },
+        {
+          "title": "Worry, Worry",
+          "track_number": 7,
+          "length_ms": 383000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/f/0/63f9ccd485c621710f5c609592e12ae4.mp3?hdnea=exp=1796049764~acl=/api/1/1/6/3/f/0/63f9ccd485c621710f5c609592e12ae4.mp3*~data=user_id=0,application_id=42~hmac=c10e5d0be6328babecede8a684fa060b84a41d1317504c05eb0ee004a4920810"
+        },
+        {
+          "title": "Woke Up This Mornin' (Live At The Regal Theater, Chicago, 1964)",
+          "track_number": 8,
+          "length_ms": 102000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/5/0/9958701aac8f8afe589da230c6f5cd4a.mp3?hdnea=exp=1796049764~acl=/api/1/1/9/9/5/0/9958701aac8f8afe589da230c6f5cd4a.mp3*~data=user_id=0,application_id=42~hmac=531f89f02e1f9161a134afbcc38060935ced620b30622ca56ddcc6fee1b86c2d"
+        },
+        {
+          "title": "You Done Lost Your Good Thing Now",
+          "track_number": 9,
+          "length_ms": 273000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/1/0/bd1b74c9a1ad00fc36769e3283c2a363.mp3?hdnea=exp=1796049764~acl=/api/1/1/b/d/1/0/bd1b74c9a1ad00fc36769e3283c2a363.mp3*~data=user_id=0,application_id=42~hmac=bea3eed6a31b78c1ba722ddfb0cee3782b7eac485d73d6efa6575d6600914023"
+        },
+        {
+          "title": "Help The Poor",
+          "track_number": 10,
+          "length_ms": 160000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/3/0/173cd243ab746eadf2b5ecfca87f3aa6.mp3?hdnea=exp=1796049764~acl=/api/1/1/1/7/3/0/173cd243ab746eadf2b5ecfca87f3aa6.mp3*~data=user_id=0,application_id=42~hmac=032fa482b1f083eb913ee4428022cfce6beeaefd576c8b9bc3d03265b996beac"
+        }
+      ]
+    },
+    {
+      "title": "Blues 'N' Jazz",
+      "artist": "B.B. King",
+      "genre": "Blues",
+      "year": 2012,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/22e3648ca9a683789d65f4386160badb/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 6234349,
+      "tracks": [
+        {
+          "title": "Inflation Blues",
+          "track_number": 1,
+          "length_ms": 252000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/6/0/8d6f3b6610ad90d693f486acffb061e6.mp3?hdnea=exp=1796049765~acl=/api/1/1/8/d/6/0/8d6f3b6610ad90d693f486acffb061e6.mp3*~data=user_id=0,application_id=42~hmac=1cb56b6f584cf762e47d191d0e5c0e5288aa5e15e81d91ccb0fb4a6b9060f42c"
+        },
+        {
+          "title": "Broken Heart",
+          "track_number": 2,
+          "length_ms": 163000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/0/0/310192a67e6bebf421977a208c8b97e6.mp3?hdnea=exp=1796049765~acl=/api/1/1/3/1/0/0/310192a67e6bebf421977a208c8b97e6.mp3*~data=user_id=0,application_id=42~hmac=20798c570cfb81b5cac82d9e2e5190a2baa82d5128488d341ece0726b72ad5b6"
+        },
+        {
+          "title": "Sell My Monkey",
+          "track_number": 3,
+          "length_ms": 182000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/d/0/7fdc3c7903f8466cab0c7946fad6b31a.mp3?hdnea=exp=1796049765~acl=/api/1/1/7/f/d/0/7fdc3c7903f8466cab0c7946fad6b31a.mp3*~data=user_id=0,application_id=42~hmac=06e8b7c4870b71e9307a4290e5b6d620ddc51cfaebb903b597fe99fc044000c8"
+        },
+        {
+          "title": "Heed My Warning",
+          "track_number": 4,
+          "length_ms": 305000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/e/0/bbee1d3b4c76a304e5ba89133c133019.mp3?hdnea=exp=1796049765~acl=/api/1/1/b/b/e/0/bbee1d3b4c76a304e5ba89133c133019.mp3*~data=user_id=0,application_id=42~hmac=10b1b5e949c0592e81aa06e646100baac205be767836bda468f269a38d834ceb"
+        },
+        {
+          "title": "Teardrops From My Eyes",
+          "track_number": 5,
+          "length_ms": 299000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/2/0/bc2eb993c557844d3637358be6315678.mp3?hdnea=exp=1796049765~acl=/api/1/1/b/c/2/0/bc2eb993c557844d3637358be6315678.mp3*~data=user_id=0,application_id=42~hmac=bb8e2d47e56b03daf4fb6bcb6d78117ccdd9063575bd9384f75ea77637408551"
+        },
+        {
+          "title": "Rainbow Riot (Album Version)",
+          "track_number": 6,
+          "length_ms": 217000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/5/0/ff511e8cee746cd92ae96d6b058ae0c0.mp3?hdnea=exp=1796049765~acl=/api/1/1/f/f/5/0/ff511e8cee746cd92ae96d6b058ae0c0.mp3*~data=user_id=0,application_id=42~hmac=06ff461bbdea8588fce65ee4469fe12117d3f4b1001e12748ab4550f4ffbde0e"
+        },
+        {
+          "title": "Darlin' You Know I Love You",
+          "track_number": 7,
+          "length_ms": 284000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/3/0/5236b433a2926af138757ab8fdaeb67b.mp3?hdnea=exp=1796049765~acl=/api/1/1/5/2/3/0/5236b433a2926af138757ab8fdaeb67b.mp3*~data=user_id=0,application_id=42~hmac=977be295a63dbc6eb6be7fc5b62a8a07227828a49215c3eb0566987eb6f97f34"
+        },
+        {
+          "title": "Make Love To Me",
+          "track_number": 8,
+          "length_ms": 255000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/c/0/cac3f7f474cef47f6dbcab332124ddbc.mp3?hdnea=exp=1796049765~acl=/api/1/1/c/a/c/0/cac3f7f474cef47f6dbcab332124ddbc.mp3*~data=user_id=0,application_id=42~hmac=becd71b7a79c35c3eedbc0000896c90ccd1fa520e3b4ab59593a4184d76caa0d"
+        },
+        {
+          "title": "I Can't Let You Go",
+          "track_number": 9,
+          "length_ms": 228000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/5/0/585280194ad3512ffc46fe496c31791f.mp3?hdnea=exp=1796049765~acl=/api/1/1/5/8/5/0/585280194ad3512ffc46fe496c31791f.mp3*~data=user_id=0,application_id=42~hmac=866d77abe46d3cb6eb8cfa0fd74fb6c61e844f414c62de1b14e998febc1f96a5"
+        }
+      ]
+    },
+    {
+      "title": "Hard Again",
+      "artist": "Muddy Waters",
+      "genre": "Blues",
+      "year": 2004,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/922d268e5b89bf65c61f658e499f8bf5/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 76057,
+      "tracks": [
+        {
+          "title": "Mannish Boy",
+          "track_number": 1,
+          "length_ms": 324000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/6/0/9a683549c7747561448546abc40527d3.mp3?hdnea=exp=1796049766~acl=/api/1/1/9/a/6/0/9a683549c7747561448546abc40527d3.mp3*~data=user_id=0,application_id=42~hmac=5b8e6af3fa11307079c87926e07d394ff06641086d7e8f6064a9c11f57c57cda"
+        },
+        {
+          "title": "Bus Driver",
+          "track_number": 2,
+          "length_ms": 465000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/e/0/55e9b4909dffe949a4c7450b8d3d684f.mp3?hdnea=exp=1796049766~acl=/api/1/1/5/5/e/0/55e9b4909dffe949a4c7450b8d3d684f.mp3*~data=user_id=0,application_id=42~hmac=67683e745e0aab74361274d13b46c15fd9ffa4635c39c1556e36d1f820790df1"
+        },
+        {
+          "title": "I Want to Be Loved #2",
+          "track_number": 3,
+          "length_ms": 141000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/f/0/0ff8327911b9d5bfac1186696ecea9a7.mp3?hdnea=exp=1796049766~acl=/api/1/1/0/f/f/0/0ff8327911b9d5bfac1186696ecea9a7.mp3*~data=user_id=0,application_id=42~hmac=c12d3305abe3451843256a79da3d62f684093b651cd482e82b5caf2b68bab880"
+        },
+        {
+          "title": "Jealous Hearted Man",
+          "track_number": 4,
+          "length_ms": 264000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/9/0/529ff81a7ee55500e331436ffd70670c.mp3?hdnea=exp=1796049766~acl=/api/1/1/5/2/9/0/529ff81a7ee55500e331436ffd70670c.mp3*~data=user_id=0,application_id=42~hmac=920b481ff9726bb5a6a39cc206376e7e9d1a365bd998dccd3c245380f2d1b9bb"
+        },
+        {
+          "title": "I Can't Be Satisfied",
+          "track_number": 5,
+          "length_ms": 209000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/b/0/87b51a765aa1044e7e00252552530dc9.mp3?hdnea=exp=1796049766~acl=/api/1/1/8/7/b/0/87b51a765aa1044e7e00252552530dc9.mp3*~data=user_id=0,application_id=42~hmac=473f55122d0ac69356afe78cce19024e733df4892840c4be836af3f3116a099a"
+        },
+        {
+          "title": "The Blues Had a Baby and They Named It Rock and Roll",
+          "track_number": 6,
+          "length_ms": 215000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/6/0/0d6ba6e6df7b90396017b409a0564c64.mp3?hdnea=exp=1796049766~acl=/api/1/1/0/d/6/0/0d6ba6e6df7b90396017b409a0564c64.mp3*~data=user_id=0,application_id=42~hmac=74eb528541882d5f391a417c895406fd0d36df2428e67d49eec610848b668e97"
+        },
+        {
+          "title": "Deep Down In Florida",
+          "track_number": 7,
+          "length_ms": 326000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/e/0/cee89a896dbb06dd876de8aeb6063bcf.mp3?hdnea=exp=1796049766~acl=/api/1/1/c/e/e/0/cee89a896dbb06dd876de8aeb6063bcf.mp3*~data=user_id=0,application_id=42~hmac=a35fad9ffe970779804ac041f0e3ce9c728ff6b1c11ef1bcd4bd104f34d72a91"
+        },
+        {
+          "title": "Crosseyed Cat",
+          "track_number": 8,
+          "length_ms": 360000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/8/0/d48e5bd1e68d990e0c5711866f3fcdea.mp3?hdnea=exp=1796049766~acl=/api/1/1/d/4/8/0/d48e5bd1e68d990e0c5711866f3fcdea.mp3*~data=user_id=0,application_id=42~hmac=4a4105d8cf3767e75b052037caea4364df8439d5ed540462010920877263d948"
+        },
+        {
+          "title": "Little Girl",
+          "track_number": 9,
+          "length_ms": 427000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/f/0/51f2192534bca75c58f6b93c34fa6c52.mp3?hdnea=exp=1796049766~acl=/api/1/1/5/1/f/0/51f2192534bca75c58f6b93c34fa6c52.mp3*~data=user_id=0,application_id=42~hmac=9bdf0a9575ca016e696e37b46887709b42a2fe3b7fc7c6fd7ed0860b4612875d"
+        },
+        {
+          "title": "Walkin' Thru the Park",
+          "track_number": 10,
+          "length_ms": 235000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/e/0/ece8e09541d429605ff517cfb80d8f9a.mp3?hdnea=exp=1796049766~acl=/api/1/1/e/c/e/0/ece8e09541d429605ff517cfb80d8f9a.mp3*~data=user_id=0,application_id=42~hmac=2278301c158c60342ef8eb4ba7de6402db5e5cb6361c97d659d187a6ed5c8e9d"
+        }
+      ]
+    },
+    {
+      "title": "Folk Singer (Expanded Edition)",
+      "artist": "Muddy Waters",
+      "genre": "Blues",
+      "year": 2018,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/0f6b5140dd8ad2517d3525934203c01e/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 70199692,
+      "tracks": [
+        {
+          "title": "My Home Is In The Delta",
+          "track_number": 1,
+          "length_ms": 238000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/d/0/73def61ef09746ef51702151754d46f6.mp3?hdnea=exp=1796049767~acl=/api/1/1/7/3/d/0/73def61ef09746ef51702151754d46f6.mp3*~data=user_id=0,application_id=42~hmac=9b2ae2d16c6af247837e96c2dbd0f4467c8f30c97ea0bb3cc2a93d8610335646"
+        },
+        {
+          "title": "Long Distance",
+          "track_number": 2,
+          "length_ms": 210000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/1/0/f11f6309aa7e5d019bc3090dea6dcbc3.mp3?hdnea=exp=1796049767~acl=/api/1/1/f/1/1/0/f11f6309aa7e5d019bc3090dea6dcbc3.mp3*~data=user_id=0,application_id=42~hmac=067958b4abb5470328ebf61a850df913cbc5e3a89dc2e8cc6c181cbd66c76d23"
+        },
+        {
+          "title": "My Captain",
+          "track_number": 3,
+          "length_ms": 310000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/c/0/c0c051e55e74476b3b7c696de7780c84.mp3?hdnea=exp=1796049767~acl=/api/1/1/c/0/c/0/c0c051e55e74476b3b7c696de7780c84.mp3*~data=user_id=0,application_id=42~hmac=15d7366a807f8b0291f30dd14d6b1a183bdd94dcce7a462df1657cb2a027e04a"
+        },
+        {
+          "title": "Good Morning Little School Girl",
+          "track_number": 4,
+          "length_ms": 192000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/7/0/727c0571bc5b4399e558ae7f0ee05da6.mp3?hdnea=exp=1796049767~acl=/api/1/1/7/2/7/0/727c0571bc5b4399e558ae7f0ee05da6.mp3*~data=user_id=0,application_id=42~hmac=8fcee72f5e041041814e1a1884d07b4e89383a72fc7ec910cd6b8d359b69cc44"
+        },
+        {
+          "title": "You Gonna Need My Help",
+          "track_number": 5,
+          "length_ms": 189000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/8/0/3d81669472bf3d219567082e80a20365.mp3?hdnea=exp=1796049767~acl=/api/1/1/3/d/8/0/3d81669472bf3d219567082e80a20365.mp3*~data=user_id=0,application_id=42~hmac=97d25e281fd530aa423bffdce2c2028f00d15d3cf6e8338f8f955d1929d35f4a"
+        },
+        {
+          "title": "Cold Weather Blues",
+          "track_number": 6,
+          "length_ms": 281000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/e/0/15ec83a5607423235c208c3ffad8569f.mp3?hdnea=exp=1796049767~acl=/api/1/1/1/5/e/0/15ec83a5607423235c208c3ffad8569f.mp3*~data=user_id=0,application_id=42~hmac=6cd137ceedbb3f7d48702fb90497080abf7adce9a04a396aa582b457f2742d3e"
+        },
+        {
+          "title": "Big Leg Woman",
+          "track_number": 7,
+          "length_ms": 205000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/6/0/926465c5de2b64a6705caa705ed394bd.mp3?hdnea=exp=1796049767~acl=/api/1/1/9/2/6/0/926465c5de2b64a6705caa705ed394bd.mp3*~data=user_id=0,application_id=42~hmac=e7691a3c1488ce53d680b005c88f5df427378aa815a394f9b0cc94b6c8e7d07e"
+        },
+        {
+          "title": "Country Boy",
+          "track_number": 8,
+          "length_ms": 209000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/4/0/fd48bc536a8ba62bd200dc4f2f5773b5.mp3?hdnea=exp=1796049767~acl=/api/1/1/f/d/4/0/fd48bc536a8ba62bd200dc4f2f5773b5.mp3*~data=user_id=0,application_id=42~hmac=bdb9a06e7f495afa798f531ce01e176a31f0ffe5617f577fd6479b5e404685ae"
+        },
+        {
+          "title": "Feel Like Going Home",
+          "track_number": 9,
+          "length_ms": 231000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/c/0/49c475b21fe38d35ae4f0ff333af6b7b.mp3?hdnea=exp=1796049767~acl=/api/1/1/4/9/c/0/49c475b21fe38d35ae4f0ff333af6b7b.mp3*~data=user_id=0,application_id=42~hmac=a90a0ab3cb97701860647ad34c84a54a433bb91d274877b1bfbea9d58374fd5a"
+        },
+        {
+          "title": "The Same Thing",
+          "track_number": 10,
+          "length_ms": 160000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/5/0/145e33167c29a3c9776ceca60c11ec54.mp3?hdnea=exp=1796049767~acl=/api/1/1/1/4/5/0/145e33167c29a3c9776ceca60c11ec54.mp3*~data=user_id=0,application_id=42~hmac=88c700250563f23597bab0ca228a805ebd7575b518a264e4661b9a91df253042"
+        },
+        {
+          "title": "You Can't Lose What You Ain't Never Had",
+          "track_number": 11,
+          "length_ms": 175000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/1/0/051f1090668c6e322beda8bdf4bc6ad5.mp3?hdnea=exp=1796049767~acl=/api/1/1/0/5/1/0/051f1090668c6e322beda8bdf4bc6ad5.mp3*~data=user_id=0,application_id=42~hmac=6fb4d83e33489644805d3e88ffc171e264fdd1b6ded0396b24701a88998b8a5a"
+        },
+        {
+          "title": "My John The Conqueror Root",
+          "track_number": 12,
+          "length_ms": 139000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/4/0/8e4e686d1ce8eabd7cfe18ac76be8423.mp3?hdnea=exp=1796049767~acl=/api/1/1/8/e/4/0/8e4e686d1ce8eabd7cfe18ac76be8423.mp3*~data=user_id=0,application_id=42~hmac=c9bfc1f3d17b95df72c02f7e611e6418f5b9d65af15c54fd82db857ca7903b7a"
+        },
+        {
+          "title": "Short Dress Woman",
+          "track_number": 13,
+          "length_ms": 166000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/0/0/bd079ac5385a031241db7dbf76f4aa04.mp3?hdnea=exp=1796049767~acl=/api/1/1/b/d/0/0/bd079ac5385a031241db7dbf76f4aa04.mp3*~data=user_id=0,application_id=42~hmac=6a790d8247fdaa30e0dbfabc4b58a89053f567603b63e9184583c6de14f640d0"
+        },
+        {
+          "title": "Put Me In Your Lay Away",
+          "track_number": 14,
+          "length_ms": 176000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/2/0/082baaec57cbe404648c3f26f084104d.mp3?hdnea=exp=1796049767~acl=/api/1/1/0/8/2/0/082baaec57cbe404648c3f26f084104d.mp3*~data=user_id=0,application_id=42~hmac=bfc73a528ab724a862f42d2f0c0ffe12609f1a2f3e74aad77426ceced7c7c666"
+        }
+      ]
+    },
+    {
+      "title": "Interstellar (Original Motion Picture Soundtrack) (Expanded Edition)",
+      "artist": "Hans Zimmer",
+      "genre": "Movie scores",
+      "year": 2014,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/4193cfd449576b01d33adeb54c2589ce/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 185320622,
+      "tracks": [
+        {
+          "title": "Dreaming of the Crash",
+          "track_number": 1,
+          "length_ms": 235000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/a/0/1da37902998a9fb27f9dcbabf6e74093.mp3?hdnea=exp=1796049768~acl=/api/1/1/1/d/a/0/1da37902998a9fb27f9dcbabf6e74093.mp3*~data=user_id=0,application_id=42~hmac=6df92934a186bdc7583f1c6a323f739b1e8718e00f302da8859657e3abf74d59"
+        },
+        {
+          "title": "Cornfield Chase",
+          "track_number": 2,
+          "length_ms": 126000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/4/0/9e4e3f7f152deaec518e502b9e5cb023.mp3?hdnea=exp=1796049768~acl=/api/1/1/9/e/4/0/9e4e3f7f152deaec518e502b9e5cb023.mp3*~data=user_id=0,application_id=42~hmac=14984e03bdb9d046c763df8dfa894147229c1bacdc4a4b57db10674131425351"
+        },
+        {
+          "title": "Dust",
+          "track_number": 3,
+          "length_ms": 341000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/a/0/1ea032a37286ce1094d33f6ebc45c747.mp3?hdnea=exp=1796049768~acl=/api/1/1/1/e/a/0/1ea032a37286ce1094d33f6ebc45c747.mp3*~data=user_id=0,application_id=42~hmac=5da975071d1ef7610d74fee73b5b07fd79fa80678f079c103dd1b20d9f3db9e2"
+        },
+        {
+          "title": "Day One (Interstellar Theme)",
+          "track_number": 4,
+          "length_ms": 199000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/b/0/e9bff816fe1b9a45833ee373e5e12a10.mp3?hdnea=exp=1796049768~acl=/api/1/1/e/9/b/0/e9bff816fe1b9a45833ee373e5e12a10.mp3*~data=user_id=0,application_id=42~hmac=e2a484babb798e1759904c6b553c21ba22bfb6cc69668f26a06e82ca9d464015"
+        },
+        {
+          "title": "Stay",
+          "track_number": 5,
+          "length_ms": 412000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/4/0/e9440989c24637274c231da3be5ab3ab.mp3?hdnea=exp=1796049768~acl=/api/1/1/e/9/4/0/e9440989c24637274c231da3be5ab3ab.mp3*~data=user_id=0,application_id=42~hmac=bcd2c8a592331f6490597b20b1c1d5845a0273cd7f01c0481836d203bf69ad3a"
+        },
+        {
+          "title": "Message from Home",
+          "track_number": 6,
+          "length_ms": 100000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/5/0/9e523bdb6713f2671c52690e5a916fed.mp3?hdnea=exp=1796049768~acl=/api/1/1/9/e/5/0/9e523bdb6713f2671c52690e5a916fed.mp3*~data=user_id=0,application_id=42~hmac=97d4bee7cfb66c197970b9ce7f0742cdfac40826e987f0480fe24635595443b3"
+        },
+        {
+          "title": "The Wormhole",
+          "track_number": 7,
+          "length_ms": 90000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/3/0/7a36556df0459966810abaea51d0b707.mp3?hdnea=exp=1796049768~acl=/api/1/1/7/a/3/0/7a36556df0459966810abaea51d0b707.mp3*~data=user_id=0,application_id=42~hmac=a2d5888655a388a043ea218e971fe7afeb52c92b63cee24138d69ba3dc01b090"
+        },
+        {
+          "title": "Mountains",
+          "track_number": 8,
+          "length_ms": 219000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/9/0/7c914eb2375c94448eed54b29ee76c99.mp3?hdnea=exp=1796049768~acl=/api/1/1/7/c/9/0/7c914eb2375c94448eed54b29ee76c99.mp3*~data=user_id=0,application_id=42~hmac=3e09e77067e60df856d6d054efef788c36edc3cff84caa2306ae93cb95200bb8"
+        },
+        {
+          "title": "Afraid of Time",
+          "track_number": 9,
+          "length_ms": 152000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/0/0/b4035fac90448eb47bb3537d3ef571ea.mp3?hdnea=exp=1796049768~acl=/api/1/1/b/4/0/0/b4035fac90448eb47bb3537d3ef571ea.mp3*~data=user_id=0,application_id=42~hmac=6a0c124cf5249560d48418a15f2fab2313dd234c0b677f2dc45aa081c9d21be7"
+        },
+        {
+          "title": "A Place Among the Stars",
+          "track_number": 10,
+          "length_ms": 207000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/5/0/795676f02312277e0ae71547db913faf.mp3?hdnea=exp=1796049768~acl=/api/1/1/7/9/5/0/795676f02312277e0ae71547db913faf.mp3*~data=user_id=0,application_id=42~hmac=2155e40483fa4bf4dc59d61c26261c7ce2face9938356be4a81df0b358dd830a"
+        },
+        {
+          "title": "Running Out",
+          "track_number": 11,
+          "length_ms": 117000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/c/0/96cb28f5d9c1a619e3213c6155f2d821.mp3?hdnea=exp=1796049768~acl=/api/1/1/9/6/c/0/96cb28f5d9c1a619e3213c6155f2d821.mp3*~data=user_id=0,application_id=42~hmac=bdff917aae26ae3052fa8b44c74141c70e3f489677a68aca0ea198eab48ff4a0"
+        },
+        {
+          "title": "I'm Going Home",
+          "track_number": 12,
+          "length_ms": 348000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/4/0/4942a494e802308fee206a8f8c4699d9.mp3?hdnea=exp=1796049768~acl=/api/1/1/4/9/4/0/4942a494e802308fee206a8f8c4699d9.mp3*~data=user_id=0,application_id=42~hmac=446909d9a3f8d517f15f07c031521263e25b0c4447e4d0d3eb6371bb67e55704"
+        },
+        {
+          "title": "Coward",
+          "track_number": 13,
+          "length_ms": 506000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/e/0/04e0dfd3a65716d505fa236cbd157f48.mp3?hdnea=exp=1796049768~acl=/api/1/1/0/4/e/0/04e0dfd3a65716d505fa236cbd157f48.mp3*~data=user_id=0,application_id=42~hmac=1a4078fe677839a7005941e5ad2244e2821ef7154a3ba4cd06ad5cf2f5758308"
+        },
+        {
+          "title": "Detach",
+          "track_number": 14,
+          "length_ms": 402000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/5/0/3d53df5791aa7358b16455e18ac79a7a.mp3?hdnea=exp=1796049768~acl=/api/1/1/3/d/5/0/3d53df5791aa7358b16455e18ac79a7a.mp3*~data=user_id=0,application_id=42~hmac=6452c9f9c537c9b3caa15cb26faf0a23ae0ae26746ae5af2732ebfb4291d2be6"
+        },
+        {
+          "title": "S.T.A.Y.",
+          "track_number": 15,
+          "length_ms": 383000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/4/0/09486190f30a2028a9bbaca59d59b5e2.mp3?hdnea=exp=1796049768~acl=/api/1/1/0/9/4/0/09486190f30a2028a9bbaca59d59b5e2.mp3*~data=user_id=0,application_id=42~hmac=2d975e2848a5443712363bfd240ee40bae6e41eda746f1dcd137647d1da35a5d"
+        },
+        {
+          "title": "Where We're Going",
+          "track_number": 16,
+          "length_ms": 461000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/1/0/2f1717da5f2755d35a456ef6072fe2cb.mp3?hdnea=exp=1796049768~acl=/api/1/1/2/f/1/0/2f1717da5f2755d35a456ef6072fe2cb.mp3*~data=user_id=0,application_id=42~hmac=3ce8ccb7ffb00fbdfd9ebd9d15eb91804291a7f3abcb212888897bdc12e0bb86"
+        },
+        {
+          "title": "First Step",
+          "track_number": 17,
+          "length_ms": 107000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/b/0/62b4162f012a36c8e2fb3a3311298b35.mp3?hdnea=exp=1796049768~acl=/api/1/1/6/2/b/0/62b4162f012a36c8e2fb3a3311298b35.mp3*~data=user_id=0,application_id=42~hmac=8ccaa3746f9364fac7481b04da0b51252eb5cc13522a1d0c1eecfb8867730321"
+        },
+        {
+          "title": "Flying Drone",
+          "track_number": 18,
+          "length_ms": 113000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/b/0/fbb0084743d1764d446732268b60fa30.mp3?hdnea=exp=1796049768~acl=/api/1/1/f/b/b/0/fbb0084743d1764d446732268b60fa30.mp3*~data=user_id=0,application_id=42~hmac=0f6c9ed7694085030e0657f286fbb9108cd15197c598442c89ee64d7e518e6ab"
+        },
+        {
+          "title": "Atmospheric Entry",
+          "track_number": 19,
+          "length_ms": 100000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/7/0/4271815360b3a1212aedad38422a39f1.mp3?hdnea=exp=1796049768~acl=/api/1/1/4/2/7/0/4271815360b3a1212aedad38422a39f1.mp3*~data=user_id=0,application_id=42~hmac=87ce89bafeac96f4e95f68902f4b8e318e70c30152b7535560f1c92f3f4e14b6"
+        },
+        {
+          "title": "No Need to Come Back",
+          "track_number": 20,
+          "length_ms": 272000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/5/0/9150508134f3ad609c2b0861a9694123.mp3?hdnea=exp=1796049768~acl=/api/1/1/9/1/5/0/9150508134f3ad609c2b0861a9694123.mp3*~data=user_id=0,application_id=42~hmac=e77d95fcac57910373f25d66121aaacc30d3623a21fdeb34c8f19757f5db26f8"
+        },
+        {
+          "title": "Imperfect Lock",
+          "track_number": 21,
+          "length_ms": 414000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/4/0/4844ec0f77890697e964ba37147b171b.mp3?hdnea=exp=1796049768~acl=/api/1/1/4/8/4/0/4844ec0f77890697e964ba37147b171b.mp3*~data=user_id=0,application_id=42~hmac=4dcca1d882b406a166597ebd318898ed6b2e6797f71cc08d1b1b24b1887017b7"
+        },
+        {
+          "title": "No Time for Caution",
+          "track_number": 22,
+          "length_ms": 246000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/7/0/be74c5eae77ac3a92b6b4350308050a9.mp3?hdnea=exp=1796049768~acl=/api/1/1/b/e/7/0/be74c5eae77ac3a92b6b4350308050a9.mp3*~data=user_id=0,application_id=42~hmac=d7c17e0e5b91daba116e11cd38f1e1e800a034376372c1a3c247dbc23b0bd163"
+        },
+        {
+          "title": "What Happens Now?",
+          "track_number": 23,
+          "length_ms": 146000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/b/0/a5b70930452bf7918300e5c2fd6ed4ec.mp3?hdnea=exp=1796049768~acl=/api/1/1/a/5/b/0/a5b70930452bf7918300e5c2fd6ed4ec.mp3*~data=user_id=0,application_id=42~hmac=231a5a493246956038f379f2f7cce797b52d5a63bda18fa42fd5112eb0477ef6"
+        },
+        {
+          "title": "Who's They?",
+          "track_number": 24,
+          "length_ms": 437000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/b/0/c2b07793c97f000db3f6815ad36847ea.mp3?hdnea=exp=1796049768~acl=/api/1/1/c/2/b/0/c2b07793c97f000db3f6815ad36847ea.mp3*~data=user_id=0,application_id=42~hmac=83fa0694cf434d9595e691ec811e905545233fe399e09461189b74661c1c2c4a"
+        },
+        {
+          "title": "Murph",
+          "track_number": 25,
+          "length_ms": 680000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/8/0/47868d0455cabc97cb3a6b43b094b6b9.mp3?hdnea=exp=1796049768~acl=/api/1/1/4/7/8/0/47868d0455cabc97cb3a6b43b094b6b9.mp3*~data=user_id=0,application_id=42~hmac=a528b63b25133de952fec62067a4c1bd8c64552caf9f23786c187439c45dd0dc"
+        },
+        {
+          "title": "Organ Variation",
+          "track_number": 26,
+          "length_ms": 291000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/2/0/cc2a7f53738c7e9e7feb6ea261314525.mp3?hdnea=exp=1796049768~acl=/api/1/1/c/c/2/0/cc2a7f53738c7e9e7feb6ea261314525.mp3*~data=user_id=0,application_id=42~hmac=0361bd06434097eb75a30f8b1c80e7032b37ded74e49094bb0822741683e3b0b"
+        },
+        {
+          "title": "Tick-Tock",
+          "track_number": 27,
+          "length_ms": 498000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/5/0/2755dd93dc1904b0078c7ceff46ca9c0.mp3?hdnea=exp=1796049768~acl=/api/1/1/2/7/5/0/2755dd93dc1904b0078c7ceff46ca9c0.mp3*~data=user_id=0,application_id=42~hmac=f8487f1b881a4cc69445729f52d9b10fe4a2c139dbf0dc9ac5bba7217a21547e"
+        },
+        {
+          "title": "Day One (Original Demo)",
+          "track_number": 28,
+          "length_ms": 229000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/5/0/c85b2dce4d98902ebe46cebd4c7c380c.mp3?hdnea=exp=1796049768~acl=/api/1/1/c/8/5/0/c85b2dce4d98902ebe46cebd4c7c380c.mp3*~data=user_id=0,application_id=42~hmac=3c7db1fe0a8459f63df780bab2c31bdb433747bf2d7c81310e5b7e55430da6f3"
+        },
+        {
+          "title": "Day One Dark",
+          "track_number": 29,
+          "length_ms": 417000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/3/0/6e3361f411f4c45e7e137b9404b9f4c5.mp3?hdnea=exp=1796049768~acl=/api/1/1/6/e/3/0/6e3361f411f4c45e7e137b9404b9f4c5.mp3*~data=user_id=0,application_id=42~hmac=9fcfce0ff34f3619a8a69aa56ee08fe935cf8115008a3b8913414b3093341eb1"
+        },
+        {
+          "title": "Do Not Go Gentle Into That Good Night",
+          "track_number": 30,
+          "length_ms": 99000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/d/0/14d35e664d90e1ca1165472f06530a28.mp3?hdnea=exp=1796049768~acl=/api/1/1/1/4/d/0/14d35e664d90e1ca1165472f06530a28.mp3*~data=user_id=0,application_id=42~hmac=a12d27a6aa6bc9e34e55ecee946dd109751743e2db028fed6c514c346ebaac45"
+        }
+      ]
+    },
+    {
+      "title": "Dune: Part Two (Original Motion Picture Soundtrack)",
+      "artist": "Hans Zimmer",
+      "genre": "Movie scores",
+      "year": 2024,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/744c9e87c3b0365df4a9553f69d54d51/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 550485632,
+      "tracks": [
+        {
+          "title": "Beginnings Are Such Delicate Times",
+          "track_number": 1,
+          "length_ms": 536000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/c/0/4bc729c73fb7002cc3f2a5672c2d7f62.mp3?hdnea=exp=1796049769~acl=/api/1/1/4/b/c/0/4bc729c73fb7002cc3f2a5672c2d7f62.mp3*~data=user_id=0,application_id=42~hmac=f410b21149dddd0a2b9a4b074dbdd8f32e01b0a2a1290fd5abd832645ac2dc90"
+        },
+        {
+          "title": "Eclipse",
+          "track_number": 2,
+          "length_ms": 313000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/5/0/b550d59ba594cfa40091c6b9625d9f9f.mp3?hdnea=exp=1796049769~acl=/api/1/1/b/5/5/0/b550d59ba594cfa40091c6b9625d9f9f.mp3*~data=user_id=0,application_id=42~hmac=8a5ffdd777c3340cb6f804394c7186ddb54f64b4a830e677a74f1502972bb691"
+        },
+        {
+          "title": "The Sietch",
+          "track_number": 3,
+          "length_ms": 154000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/9/0/479373f8d1f316aa69c3423229635299.mp3?hdnea=exp=1796049769~acl=/api/1/1/4/7/9/0/479373f8d1f316aa69c3423229635299.mp3*~data=user_id=0,application_id=42~hmac=b243bf826c0d405f239dbd56f061c4749bf39dde38a13580a5146bb85371f14f"
+        },
+        {
+          "title": "Water of Life",
+          "track_number": 4,
+          "length_ms": 186000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/7/0/1976f9dbd88843de6f0cd70c5d1d8291.mp3?hdnea=exp=1796049769~acl=/api/1/1/1/9/7/0/1976f9dbd88843de6f0cd70c5d1d8291.mp3*~data=user_id=0,application_id=42~hmac=cd042bc68e420cb58e5edc602dba26d95ce81f84c359bf2d4e32941373782e8b"
+        },
+        {
+          "title": "A Time of Quiet Between the Storms",
+          "track_number": 5,
+          "length_ms": 261000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/8/0/04818c1470db4d47a26e3d6c78c7a9af.mp3?hdnea=exp=1796049769~acl=/api/1/1/0/4/8/0/04818c1470db4d47a26e3d6c78c7a9af.mp3*~data=user_id=0,application_id=42~hmac=b73c3739d21e3b8fce60c03b5cbaea7a608457b5b16f390436e306a5e5c0c071"
+        },
+        {
+          "title": "Harvester Attack",
+          "track_number": 6,
+          "length_ms": 220000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/f/0/b1f6bfbc0d1de633ea8b567e62c744e3.mp3?hdnea=exp=1796049769~acl=/api/1/1/b/1/f/0/b1f6bfbc0d1de633ea8b567e62c744e3.mp3*~data=user_id=0,application_id=42~hmac=a8e92dd1bd9e248ca12ff758541d2934105f2675e9131c3ddbe1484fc9f34ef5"
+        },
+        {
+          "title": "Worm Ride",
+          "track_number": 7,
+          "length_ms": 139000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/6/0/a665e5587b7096cb31558c7a6a7bd26f.mp3?hdnea=exp=1796049769~acl=/api/1/1/a/6/6/0/a665e5587b7096cb31558c7a6a7bd26f.mp3*~data=user_id=0,application_id=42~hmac=2184e3c6a7d738c9b38855bbf13089b37f73c162548508b55649d1d4ab01437c"
+        },
+        {
+          "title": "Ornithopter Attack",
+          "track_number": 8,
+          "length_ms": 130000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/b/0/3db23bb94ace942a04f5885a3b981ac5.mp3?hdnea=exp=1796049769~acl=/api/1/1/3/d/b/0/3db23bb94ace942a04f5885a3b981ac5.mp3*~data=user_id=0,application_id=42~hmac=18f09244b7933f8b92471d45333f9c1f5f89eacd1fcd596bc536c5db0cec2068"
+        },
+        {
+          "title": "Each Man Is a Little War",
+          "track_number": 9,
+          "length_ms": 81000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/7/0/6b756cff3976eaac81837162530291ef.mp3?hdnea=exp=1796049769~acl=/api/1/1/6/b/7/0/6b756cff3976eaac81837162530291ef.mp3*~data=user_id=0,application_id=42~hmac=273005ffe66454988e8807d215f2656d16eb41943c5e0f8d2657bcb5ecbbdbda"
+        },
+        {
+          "title": "Harkonnen Arena",
+          "track_number": 10,
+          "length_ms": 322000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/9/0/a89bb7b711a5d35d771011fc03f125ab.mp3?hdnea=exp=1796049769~acl=/api/1/1/a/8/9/0/a89bb7b711a5d35d771011fc03f125ab.mp3*~data=user_id=0,application_id=42~hmac=a362d5300ca1ea35c2ccbea47973a7030b0b1cec4dd9681a6e52de06565d31cc"
+        },
+        {
+          "title": "Spice",
+          "track_number": 11,
+          "length_ms": 37000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/c/0/dace1c03dc05eee60a664c399b0229ec.mp3?hdnea=exp=1796049769~acl=/api/1/1/d/a/c/0/dace1c03dc05eee60a664c399b0229ec.mp3*~data=user_id=0,application_id=42~hmac=cdc95950181440e3db8cea8ea1a2c791a08c11d4310e1b1fb143b8f9d70926ba"
+        },
+        {
+          "title": "Seduction",
+          "track_number": 12,
+          "length_ms": 122000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/2/0/0927650c1028efc72b8eda68f219568a.mp3?hdnea=exp=1796049769~acl=/api/1/1/0/9/2/0/0927650c1028efc72b8eda68f219568a.mp3*~data=user_id=0,application_id=42~hmac=f432ffe27f499b5418a1fdcd34b2a75d8c184febfbc9c0b94296439b8ac32eeb"
+        },
+        {
+          "title": "Never Lose Me",
+          "track_number": 13,
+          "length_ms": 76000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/c/0/2acf1f4d1dc00a443ddd56471dc98bd6.mp3?hdnea=exp=1796049769~acl=/api/1/1/2/a/c/0/2acf1f4d1dc00a443ddd56471dc98bd6.mp3*~data=user_id=0,application_id=42~hmac=8c6d6818b47da4132f978fc79deb71bbd97925022dd7da80d9eb64503fb0749c"
+        },
+        {
+          "title": "Travel South",
+          "track_number": 14,
+          "length_ms": 70000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/f/0/3bf7c8676ab4916364f160e6f2b926c6.mp3?hdnea=exp=1796049769~acl=/api/1/1/3/b/f/0/3bf7c8676ab4916364f160e6f2b926c6.mp3*~data=user_id=0,application_id=42~hmac=869c049b4eca95a4152d4ead7bc888acbe45ebed8f6e0dd452935d262035be6d"
+        },
+        {
+          "title": "Paul Drinks",
+          "track_number": 15,
+          "length_ms": 107000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/d/0/e0d155921dc63c25b1c7d2df3cfa7e5b.mp3?hdnea=exp=1796049769~acl=/api/1/1/e/0/d/0/e0d155921dc63c25b1c7d2df3cfa7e5b.mp3*~data=user_id=0,application_id=42~hmac=3b60b92713dbe2026c8b35bdab18ae0d6c32cfd1506a81f72e0213f8296295ab"
+        },
+        {
+          "title": "Resurrection",
+          "track_number": 16,
+          "length_ms": 136000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/b/0/5eb19fdbf78deed71f99846cdaa720b8.mp3?hdnea=exp=1796049769~acl=/api/1/1/5/e/b/0/5eb19fdbf78deed71f99846cdaa720b8.mp3*~data=user_id=0,application_id=42~hmac=0ebe61dba472c8b2aa05588518509d8edb6dbb9d459165f4d96fba361170ee90"
+        },
+        {
+          "title": "Arrival",
+          "track_number": 17,
+          "length_ms": 100000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/1/0/c2188b8ae3780d028cf832c6fec6ddc6.mp3?hdnea=exp=1796049769~acl=/api/1/1/c/2/1/0/c2188b8ae3780d028cf832c6fec6ddc6.mp3*~data=user_id=0,application_id=42~hmac=c69fc09ce05bc3c5e659bc4ebaea78b44fadf80e380e10cf037bc3928244169b"
+        },
+        {
+          "title": "Southern Messiah",
+          "track_number": 18,
+          "length_ms": 322000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/1/0/041c21e199c6342b5f18fdacbbe0a660.mp3?hdnea=exp=1796049769~acl=/api/1/1/0/4/1/0/041c21e199c6342b5f18fdacbbe0a660.mp3*~data=user_id=0,application_id=42~hmac=d3b0995cfa809268d6c9887e0302974f63ad11d2814ec321d811fa13ad95afe7"
+        },
+        {
+          "title": "The Emperor",
+          "track_number": 19,
+          "length_ms": 98000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/5/0/7c5e2063241daa26ffda9fbef7415c40.mp3?hdnea=exp=1796049769~acl=/api/1/1/7/c/5/0/7c5e2063241daa26ffda9fbef7415c40.mp3*~data=user_id=0,application_id=42~hmac=a69c21c7b9318e2e94e42107895f6a00923b5da4972402cb590d250f6daf01cc"
+        },
+        {
+          "title": "Worm Army",
+          "track_number": 20,
+          "length_ms": 213000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/8/0/bb8d414f4dc8fdfbcde63869b070364e.mp3?hdnea=exp=1796049769~acl=/api/1/1/b/b/8/0/bb8d414f4dc8fdfbcde63869b070364e.mp3*~data=user_id=0,application_id=42~hmac=e5cd9a648dfa06355212931c5d547bb455ca3bff5e9a28be8b8b29cc488cbdcd"
+        },
+        {
+          "title": "Gurney Battle",
+          "track_number": 21,
+          "length_ms": 145000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/d/0/45d243b35a0b1364a0b33398c2edf657.mp3?hdnea=exp=1796049769~acl=/api/1/1/4/5/d/0/45d243b35a0b1364a0b33398c2edf657.mp3*~data=user_id=0,application_id=42~hmac=7f38004cac2b60eb8fefaee155d980ba32efeb32d9b59508295d8c8c3e9aa207"
+        },
+        {
+          "title": "You Fought Well",
+          "track_number": 22,
+          "length_ms": 102000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/4/0/3d4fef9838b17c6c3a2e55b6684b4078.mp3?hdnea=exp=1796049769~acl=/api/1/1/3/d/4/0/3d4fef9838b17c6c3a2e55b6684b4078.mp3*~data=user_id=0,application_id=42~hmac=8e51ac50b5d7295d2669271eb544610494f72c0a415fece714cb35d665c821de"
+        },
+        {
+          "title": "Kiss the Ring",
+          "track_number": 23,
+          "length_ms": 192000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/a/0/96aa8d4794de0edacaf5f22469515511.mp3?hdnea=exp=1796049769~acl=/api/1/1/9/6/a/0/96aa8d4794de0edacaf5f22469515511.mp3*~data=user_id=0,application_id=42~hmac=7cd9c17cac4385fc5472ec9e5cc1c4eaaa32b041603dd06ce641587208a6f2bf"
+        },
+        {
+          "title": "Only I Will Remain",
+          "track_number": 24,
+          "length_ms": 404000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/f/0/78f6743f67d4163e6c1f6494064cb389.mp3?hdnea=exp=1796049769~acl=/api/1/1/7/8/f/0/78f6743f67d4163e6c1f6494064cb389.mp3*~data=user_id=0,application_id=42~hmac=70502b6ba61b54486212f47e8843d3e70ca2027c1b51cd5aa7d81660e8bbd2a7"
+        },
+        {
+          "title": "Lisan al Gaib",
+          "track_number": 25,
+          "length_ms": 396000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/8/0/ce86a50ec626e667cdff3bbeb8eff6e6.mp3?hdnea=exp=1796049769~acl=/api/1/1/c/e/8/0/ce86a50ec626e667cdff3bbeb8eff6e6.mp3*~data=user_id=0,application_id=42~hmac=48beb7a25542dced757d5d3e107d298a9122f204831564d92012f5ac682b3d69"
+        }
+      ]
+    },
+    {
+      "title": "Star Wars Episode IV: A New Hope (Original Motion Picture Soundtrack)",
+      "artist": "John Williams",
+      "genre": "Movie scores",
+      "year": 2017,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/3a9e9f9d3d89b0df86c89c662fb8b8aa/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 20044821,
+      "tracks": [
+        {
+          "title": "Episode IV - Main Title",
+          "track_number": 1,
+          "length_ms": 325000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/9/0/c79da5353c196850d43df93dd8fb29c7.mp3?hdnea=exp=1796049770~acl=/api/1/1/c/7/9/0/c79da5353c196850d43df93dd8fb29c7.mp3*~data=user_id=0,application_id=42~hmac=4cffaa86f2ad7636cf9098b0a92e1127f57263d79f8e10688c1bd272068315ac"
+        },
+        {
+          "title": "Episode IV - Imperial Attack",
+          "track_number": 2,
+          "length_ms": 379000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/9/0/ad943419735f0f7f01bc2a9b77341504.mp3?hdnea=exp=1796049770~acl=/api/1/1/a/d/9/0/ad943419735f0f7f01bc2a9b77341504.mp3*~data=user_id=0,application_id=42~hmac=f9381cfa9b20731970763f403051e5ae16869337100cef078a658a17da231dc1"
+        },
+        {
+          "title": "Episode IV - Princess Leia's Theme",
+          "track_number": 3,
+          "length_ms": 264000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/8/0/d881df75bc301a861da54259fd411cd5.mp3?hdnea=exp=1796049770~acl=/api/1/1/d/8/8/0/d881df75bc301a861da54259fd411cd5.mp3*~data=user_id=0,application_id=42~hmac=75b94a8fb07a4b7f4dff12ca04b4d6766a334423cdb715c10b98ea579dae97df"
+        },
+        {
+          "title": "Episode IV - The Desert and the Robot Auction",
+          "track_number": 4,
+          "length_ms": 173000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/0/0/3a037ff78826b149521bcb550dfcb54b.mp3?hdnea=exp=1796049770~acl=/api/1/1/3/a/0/0/3a037ff78826b149521bcb550dfcb54b.mp3*~data=user_id=0,application_id=42~hmac=61d3a87471bf8aed1b957f09086925897cb26db7b7a8107e7af5c4520218103d"
+        },
+        {
+          "title": "Episode IV - Ben's Death and TIE Fighter Attack",
+          "track_number": 5,
+          "length_ms": 230000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/6/0/2d692156864166344a656ace65b0bcb9.mp3?hdnea=exp=1796049770~acl=/api/1/1/2/d/6/0/2d692156864166344a656ace65b0bcb9.mp3*~data=user_id=0,application_id=42~hmac=7dc6cfefaade1f6b5260bcb831119712124430f65825fc506b57e82dc963d366"
+        },
+        {
+          "title": "Episode IV - The Little People Work",
+          "track_number": 6,
+          "length_ms": 246000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/7/0/b27dbeaad8e9bbbd50aa3358a8a4a1c9.mp3?hdnea=exp=1796049770~acl=/api/1/1/b/2/7/0/b27dbeaad8e9bbbd50aa3358a8a4a1c9.mp3*~data=user_id=0,application_id=42~hmac=d8cbb8c6524357b972ad9aaa3450261d38294050e2f5d4c4964693533d072ac8"
+        },
+        {
+          "title": "Episode IV - Rescue of the Princess",
+          "track_number": 7,
+          "length_ms": 290000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/b/0/7fb9e60916fde790da54c7e60ecd32e8.mp3?hdnea=exp=1796049770~acl=/api/1/1/7/f/b/0/7fb9e60916fde790da54c7e60ecd32e8.mp3*~data=user_id=0,application_id=42~hmac=89c835872e1a6cfbfcdcec31482bbea813fba8153745a92073c28af7d8b5ccc0"
+        },
+        {
+          "title": "Episode IV - Inner City",
+          "track_number": 8,
+          "length_ms": 256000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/c/0/5bcfcb93cee08afd41463b1a3f44d1ba.mp3?hdnea=exp=1796049770~acl=/api/1/1/5/b/c/0/5bcfcb93cee08afd41463b1a3f44d1ba.mp3*~data=user_id=0,application_id=42~hmac=8eb256c3b6ac45386db4010e1ca17b925a26b3ba70663ef6b2df1463ebc8339b"
+        },
+        {
+          "title": "Episode IV - Cantina Band",
+          "track_number": 9,
+          "length_ms": 167000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/5/0/ae533fca25051c2a650983fcb9cded67.mp3?hdnea=exp=1796049770~acl=/api/1/1/a/e/5/0/ae533fca25051c2a650983fcb9cded67.mp3*~data=user_id=0,application_id=42~hmac=0bd9bbf49aec6cfc784bb50ea472b9cf1b44e3d86d5a8ce38da1261b914a3ccc"
+        },
+        {
+          "title": "Episode IV - The Land of the Sandpeople",
+          "track_number": 10,
+          "length_ms": 171000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/8/0/e4859fe1c57b7078db796bfcde0db2c3.mp3?hdnea=exp=1796049770~acl=/api/1/1/e/4/8/0/e4859fe1c57b7078db796bfcde0db2c3.mp3*~data=user_id=0,application_id=42~hmac=1c0415cbdb7370436a853f85c6f3c3f96a5f2257d244267a885e890223dd5b27"
+        },
+        {
+          "title": "Episode IV - Mouse Robot and Blasting Off",
+          "track_number": 11,
+          "length_ms": 244000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/c/0/b5c58da432a15b25ea50ed65ef347a13.mp3?hdnea=exp=1796049770~acl=/api/1/1/b/5/c/0/b5c58da432a15b25ea50ed65ef347a13.mp3*~data=user_id=0,application_id=42~hmac=34178f12c98dcdc5a1c75b0aa09fd0dc19b991794c2fdb306494866ec62e0b57"
+        },
+        {
+          "title": "Episode IV - The Return Home",
+          "track_number": 12,
+          "length_ms": 168000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/8/0/108b684b07860afb5d78e3e1f5f74897.mp3?hdnea=exp=1796049770~acl=/api/1/1/1/0/8/0/108b684b07860afb5d78e3e1f5f74897.mp3*~data=user_id=0,application_id=42~hmac=5be5889f8545461dc718706f97b6d831b453f5787b1fe4318d961232a228440b"
+        },
+        {
+          "title": "Episode IV - The Walls Converge",
+          "track_number": 13,
+          "length_ms": 274000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/6/0/766055410be5c0f5e76faa7b3e78421d.mp3?hdnea=exp=1796049770~acl=/api/1/1/7/6/6/0/766055410be5c0f5e76faa7b3e78421d.mp3*~data=user_id=0,application_id=42~hmac=832d50ce3ce7ff5f01d488e3bd90c66871d6b6c6c1b2d77c9a9bf6cc86333796"
+        },
+        {
+          "title": "Episode IV - The Princess Appears",
+          "track_number": 14,
+          "length_ms": 246000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/2/0/e929e21de6f17035698ff5caf5503dbc.mp3?hdnea=exp=1796049770~acl=/api/1/1/e/9/2/0/e929e21de6f17035698ff5caf5503dbc.mp3*~data=user_id=0,application_id=42~hmac=5b7f3946da1d58298474d45f22c021918efc966cd16366681af1580e633f828a"
+        },
+        {
+          "title": "Episode IV - The Last Battle",
+          "track_number": 15,
+          "length_ms": 727000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/d/0/31d734535fbc9920fc1bf8666fc5d9c9.mp3?hdnea=exp=1796049770~acl=/api/1/1/3/1/d/0/31d734535fbc9920fc1bf8666fc5d9c9.mp3*~data=user_id=0,application_id=42~hmac=a1f79ba66186c1dcd8e0615632385fb24f4a6f20128ccb1d2d2f76c36830641b"
+        },
+        {
+          "title": "Episode IV - The Throne Room and End Title",
+          "track_number": 16,
+          "length_ms": 329000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/2/0/342da9604a653d3c2f9997b70be992bb.mp3?hdnea=exp=1796049770~acl=/api/1/1/3/4/2/0/342da9604a653d3c2f9997b70be992bb.mp3*~data=user_id=0,application_id=42~hmac=b7197c44cdc2fc94b1f3684c0973c56137fe3e060afd70d0520eec8553934f01"
+        }
+      ]
+    },
+    {
+      "title": "Star Wars: The Rise of Skywalker (Original Motion Picture Soundtrack)",
+      "artist": "John Williams",
+      "genre": "Movie scores",
+      "year": 2019,
+      "release_type": "Album",
+      "cover_url": "https://cdn-images.dzcdn.net/images/cover/2ad705142df21ab7bb3d15e28e4c460f/1000x1000-000000-80-0-0.jpg",
+      "deezer_id": 122987032,
+      "tracks": [
+        {
+          "title": "Fanfare and Prologue",
+          "track_number": 1,
+          "length_ms": 274000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/2/0/37250dc8c48e0706ee5af96026ea59d4.mp3?hdnea=exp=1796049771~acl=/api/1/1/3/7/2/0/37250dc8c48e0706ee5af96026ea59d4.mp3*~data=user_id=0,application_id=42~hmac=7e5e820e7e7a6ba4d3c898dbc07c038a65f4af6ca132434134b4b52994bf0505"
+        },
+        {
+          "title": "Journey to Exegol",
+          "track_number": 2,
+          "length_ms": 169000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/b/0/d1bd72a46c87c9e3e1d804bbf40745f6.mp3?hdnea=exp=1796049771~acl=/api/1/1/d/1/b/0/d1bd72a46c87c9e3e1d804bbf40745f6.mp3*~data=user_id=0,application_id=42~hmac=984e1526757228be64c54dea080c1cefddc87227838eafd1eaab4f1340f1a7bf"
+        },
+        {
+          "title": "The Rise of Skywalker",
+          "track_number": 3,
+          "length_ms": 258000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/6/0/96617458d4f36022aa4fb817674c11ff.mp3?hdnea=exp=1796049771~acl=/api/1/1/9/6/6/0/96617458d4f36022aa4fb817674c11ff.mp3*~data=user_id=0,application_id=42~hmac=a38c4b58a544de2c96b1c000c36feb880bf31aa8ea7f5bd058a12662cea4be0c"
+        },
+        {
+          "title": "The Old Death Star",
+          "track_number": 4,
+          "length_ms": 196000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/1/0/2f130f15072d359eff197e504bc0e7af.mp3?hdnea=exp=1796049771~acl=/api/1/1/2/f/1/0/2f130f15072d359eff197e504bc0e7af.mp3*~data=user_id=0,application_id=42~hmac=50da19e224d0d62189dea5988755b6a879132a9deb4f0ff76e722df067481d16"
+        },
+        {
+          "title": "The Speeder Chase",
+          "track_number": 5,
+          "length_ms": 201000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/d/0/6fd4b7f01d079b392e768aeff2697ab2.mp3?hdnea=exp=1796049771~acl=/api/1/1/6/f/d/0/6fd4b7f01d079b392e768aeff2697ab2.mp3*~data=user_id=0,application_id=42~hmac=e1db2bc4c483bd0d44989a549fe98b91e55c22d1b948d8479c0d9b7d6dd2b012"
+        },
+        {
+          "title": "Destiny of a Jedi",
+          "track_number": 6,
+          "length_ms": 312000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/d/0/a7d1b6142429fa379179966456d9b2cf.mp3?hdnea=exp=1796049771~acl=/api/1/1/a/7/d/0/a7d1b6142429fa379179966456d9b2cf.mp3*~data=user_id=0,application_id=42~hmac=4c2f1982af4dfa25c1d8bf677f9eb486b8b66c3c0cf92ddc588577501ee74b71"
+        },
+        {
+          "title": "Anthem of Evil",
+          "track_number": 7,
+          "length_ms": 203000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/4/0/384d8822736ee4178d5de566b12330ce.mp3?hdnea=exp=1796049771~acl=/api/1/1/3/8/4/0/384d8822736ee4178d5de566b12330ce.mp3*~data=user_id=0,application_id=42~hmac=1739af28fbf3ff71a8fa7d65989220478218d69b3e447301cc4e680f1ad57355"
+        },
+        {
+          "title": "Fleeing from Kijimi",
+          "track_number": 8,
+          "length_ms": 171000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/3/0/55312515d1cdf7177f342c7ea011cf33.mp3?hdnea=exp=1796049771~acl=/api/1/1/5/5/3/0/55312515d1cdf7177f342c7ea011cf33.mp3*~data=user_id=0,application_id=42~hmac=b4e20bd66afab133dd81979189a7efa86a42907c936c19e0a4f92ce897f04d7a"
+        },
+        {
+          "title": "We Go Together",
+          "track_number": 9,
+          "length_ms": 197000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/5/0/4c568390a95e5f5d2ee032b73af13983.mp3?hdnea=exp=1796049771~acl=/api/1/1/4/c/5/0/4c568390a95e5f5d2ee032b73af13983.mp3*~data=user_id=0,application_id=42~hmac=f8b4204bb271a67a36623dfd7145733f6390596711397ecd9e66876be2f4389f"
+        },
+        {
+          "title": "Join Me",
+          "track_number": 10,
+          "length_ms": 222000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/7/0/8b7fc1d4fd377d1507767565a4d0d99d.mp3?hdnea=exp=1796049771~acl=/api/1/1/8/b/7/0/8b7fc1d4fd377d1507767565a4d0d99d.mp3*~data=user_id=0,application_id=42~hmac=7178687c2bfdd223cdd4f09e5fe2488b216138fb1d5b6d7d0417c0b80284ff54"
+        },
+        {
+          "title": "They Will Come",
+          "track_number": 11,
+          "length_ms": 170000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/5/0/9b570236586ed7bf2d345084d8abcf7f.mp3?hdnea=exp=1796049771~acl=/api/1/1/9/b/5/0/9b570236586ed7bf2d345084d8abcf7f.mp3*~data=user_id=0,application_id=42~hmac=001abfc4b3e204a50f64a8ddf9298c719f3c84b40b86e3dea8322ddf0aafe58a"
+        },
+        {
+          "title": "The Final Saber Duel",
+          "track_number": 12,
+          "length_ms": 237000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/8/0/eb8a44f5c0b8a23d92bbedc7978d9130.mp3?hdnea=exp=1796049771~acl=/api/1/1/e/b/8/0/eb8a44f5c0b8a23d92bbedc7978d9130.mp3*~data=user_id=0,application_id=42~hmac=f7a38e38fe00ec84d85d04749e4f406505e7a7abf81a1e78e7d0c481580f7dfc"
+        },
+        {
+          "title": "Battle of the Resistance",
+          "track_number": 13,
+          "length_ms": 171000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/0/0/c90dd2af56f73c6ce2efc9f52eed3926.mp3?hdnea=exp=1796049771~acl=/api/1/1/c/9/0/0/c90dd2af56f73c6ce2efc9f52eed3926.mp3*~data=user_id=0,application_id=42~hmac=3f612c464ec56b812465272328ea9777b180fd03310e3d30fd1290404eacf689"
+        },
+        {
+          "title": "Approaching the Throne",
+          "track_number": 14,
+          "length_ms": 256000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/9/0/7a9d62da2713c77fce85e8b1b344a800.mp3?hdnea=exp=1796049771~acl=/api/1/1/7/a/9/0/7a9d62da2713c77fce85e8b1b344a800.mp3*~data=user_id=0,application_id=42~hmac=5ce7a0f921403973823b74a133e5456b10b62fd49fb325487ae6883ca98df05f"
+        },
+        {
+          "title": "The Force Is with You",
+          "track_number": 15,
+          "length_ms": 239000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/5/0/0f5ce7ab58f80d59dbac85e880d8cdb9.mp3?hdnea=exp=1796049771~acl=/api/1/1/0/f/5/0/0f5ce7ab58f80d59dbac85e880d8cdb9.mp3*~data=user_id=0,application_id=42~hmac=044e3ce742ffcf26ea41036eae0c19adb9fb2ae501d76fd426833cf1176a9eda"
+        },
+        {
+          "title": "Farewell",
+          "track_number": 16,
+          "length_ms": 314000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/6/0/d96db312022cf05c10d6dd753695ed93.mp3?hdnea=exp=1796049771~acl=/api/1/1/d/9/6/0/d96db312022cf05c10d6dd753695ed93.mp3*~data=user_id=0,application_id=42~hmac=9e1f4c23fe997042dded1777374e670b4dc890fe6f0a9122e0e9277f9b3e44ad"
+        },
+        {
+          "title": "Reunion",
+          "track_number": 17,
+          "length_ms": 244000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/1/0/6c17d00bd437a4d7b00cedc23ff78d9f.mp3?hdnea=exp=1796049771~acl=/api/1/1/6/c/1/0/6c17d00bd437a4d7b00cedc23ff78d9f.mp3*~data=user_id=0,application_id=42~hmac=14111ff594c4c73177247f4505bcc954b27722628195a0d9bee8bc29f651710c"
+        },
+        {
+          "title": "A New Home",
+          "track_number": 18,
+          "length_ms": 107000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/9/0/de9cdfee8740340ef07c9e8eef5e9de5.mp3?hdnea=exp=1796049771~acl=/api/1/1/d/e/9/0/de9cdfee8740340ef07c9e8eef5e9de5.mp3*~data=user_id=0,application_id=42~hmac=4a90f8f4c4e7b444a7bdd3d2a4838b2569ec3a9b436c9712e505e28c9088b9b7"
+        },
+        {
+          "title": "Finale",
+          "track_number": 19,
+          "length_ms": 651000,
+          "preview_url": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/d/0/b4d0f1a860aa7eb2709311708d69ed22.mp3?hdnea=exp=1796049771~acl=/api/1/1/b/4/d/0/b4d0f1a860aa7eb2709311708d69ed22.mp3*~data=user_id=0,application_id=42~hmac=2b73ec892e4e4e9774e1987f4ad106c355ab3b6666d3b6c4d54882035b4d895d"
+        }
+      ]
+    }
+  ]
+}

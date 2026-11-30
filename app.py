@@ -1,10 +1,13 @@
 from pathlib import Path
+from contextlib import contextmanager
 import os
+import secrets
 import sqlite3
 import json
 import re
 import urllib.parse
 import urllib.request
+from typing import Generator
 from flask import Flask, abort, flash, redirect, render_template, request, session, url_for
 from werkzeug.security import check_password_hash, generate_password_hash
 
@@ -12,6 +15,11 @@ BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = Path(os.environ.get('TRACKD_DATABASE_PATH', BASE_DIR / 'trackd.db'))
 app = Flask(__name__)
 app.secret_key = os.environ.get('TRACKD_SECRET_KEY', 'local-development-only-change-before-deploying')
+app.config.update(
+    SESSION_COOKIE_HTTPONLY=True,
+    SESSION_COOKIE_SAMESITE='Lax',
+    SESSION_COOKIE_SECURE=os.environ.get('TRACKD_SECURE_COOKIE', '').lower() == 'true',
+)
 
 ALBUMS = [
     (1, 'Blonde', 'Frank Ocean', 2016, 'Pop', 'art-blonde'),
@@ -115,11 +123,16 @@ COMING_SOON_SECTIONS = {
     'my-account': 'My Account',
 }
 
-def get_db():
+@contextmanager
+def get_db() -> Generator[sqlite3.Connection, None, None]:
     connection = sqlite3.connect(DB_PATH)
     connection.row_factory = sqlite3.Row
     connection.execute('PRAGMA foreign_keys = ON')
-    return connection
+    try:
+        yield connection
+        connection.commit()
+    finally:
+        connection.close()
 
 
 def get_sort(requested_sort, default='trending'):
@@ -143,6 +156,7 @@ def init_db():
             CREATE TABLE IF NOT EXISTS reviews (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 album_id INTEGER NOT NULL REFERENCES albums(id),
+                user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
                 display_name TEXT NOT NULL,
                 rating REAL NOT NULL CHECK(rating >= 0.5 AND rating <= 5),
                 review_text TEXT NOT NULL,
@@ -229,13 +243,26 @@ def init_db():
             db.execute('ALTER TABLE songs ADD COLUMN preview_url TEXT')
         db.executescript('''CREATE TABLE IF NOT EXISTS song_reviews (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
-            song_id INTEGER NOT NOT REFERENCES songs(id) ON DELETE CASCADE,
+            song_id INTEGER NOT NULL REFERENCES songs(id) ON DELETE CASCADE,
+            user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
             display_name TEXT NOT NULL,
             rating REAL NOT NULL CHECK(rating >= 0.5 AND rating <= 5),
             review_text TEXT NOT NULL,
             created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
             category TEXT NOT NULL DEFAULT 'Chilling'
-        );'''.replace('song_id INTEGER NOT NOT REFERENCES', 'song_id INTEGER NOT NULL REFERENCES'))
+        );''')
+        review_columns = {row['name'] for row in db.execute('PRAGMA table_info(reviews)')}
+        if 'user_id' not in review_columns:
+            db.execute('ALTER TABLE reviews ADD COLUMN user_id INTEGER REFERENCES users(id) ON DELETE SET NULL')
+        song_review_columns = {row['name'] for row in db.execute('PRAGMA table_info(song_reviews)')}
+        if 'user_id' not in song_review_columns:
+            db.execute('ALTER TABLE song_reviews ADD COLUMN user_id INTEGER REFERENCES users(id) ON DELETE SET NULL')
+        db.execute('CREATE INDEX IF NOT EXISTS idx_reviews_user_id ON reviews(user_id)')
+        db.execute('CREATE INDEX IF NOT EXISTS idx_song_reviews_user_id ON song_reviews(user_id)')
+        db.execute('''CREATE UNIQUE INDEX IF NOT EXISTS idx_reviews_user_album
+                      ON reviews(user_id, album_id) WHERE user_id IS NOT NULL''')
+        db.execute('''CREATE UNIQUE INDEX IF NOT EXISTS idx_song_reviews_user_song
+                      ON song_reviews(user_id, song_id) WHERE user_id IS NOT NULL''')
         if 'chart_rank' not in song_columns:
             db.execute('ALTER TABLE songs ADD COLUMN chart_rank INTEGER')
         if 'chart_rank_updated_at' not in song_columns:
@@ -375,6 +402,133 @@ def init_db():
              'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/',
              'David Shankbone / Wikimedia Commons', 'ye'),
         )
+        apply_bundled_genre_catalog(db)
+
+
+def apply_bundled_genre_catalog(db):
+    catalog_path = BASE_DIR / 'data' / 'genre_catalog.json'
+    with catalog_path.open(encoding='utf-8') as catalog_file:
+        catalog = json.load(catalog_file)
+
+    genre_ids = {row['name']: row['id'] for row in db.execute('SELECT id, name FROM genres')}
+    musician_ids = {}
+    musician_slugs = {}
+    for artist in catalog['artists']:
+        genre_id = genre_ids.get(artist['genre'])
+        if genre_id is None:
+            raise RuntimeError(f"Catalog genre {artist['genre']!r} is missing from the database.")
+
+        musician = db.execute(
+            'SELECT id, name FROM musicians WHERE name = ? COLLATE NOCASE',
+            (artist['name'],),
+        ).fetchone()
+        if musician is None:
+            musician = db.execute(
+                'SELECT id, name FROM musicians WHERE slug = ?',
+                (artist['slug'],),
+            ).fetchone()
+            if musician is not None and musician['name'].casefold() != artist['name'].casefold():
+                raise RuntimeError(f"Catalog slug {artist['slug']!r} belongs to another musician.")
+        if musician is None:
+            cursor = db.execute(
+                '''INSERT INTO musicians (name, slug, image_url, image_source_url)
+                   VALUES (?, ?, ?, ?)''',
+                (artist['name'], artist['slug'], artist['image_url'], artist['image_source_url']),
+            )
+            musician_id = cursor.lastrowid
+        else:
+            musician_id = musician['id']
+            db.execute(
+                '''UPDATE musicians SET image_url = COALESCE(image_url, ?),
+                   image_source_url = COALESCE(image_source_url, ?) WHERE id = ?''',
+                (artist['image_url'], artist['image_source_url'], musician_id),
+            )
+
+        musician_ids[artist['name']] = musician_id
+        musician_slugs[artist['name']] = artist['slug']
+        db.execute(
+            'INSERT OR IGNORE INTO musician_genres (musician_id, genre_id) VALUES (?, ?)',
+            (musician_id, genre_id),
+        )
+        existing_albums = db.execute(
+            'SELECT id FROM albums WHERE artist = ? COLLATE NOCASE',
+            (artist['name'],),
+        ).fetchall()
+        for album in existing_albums:
+            db.execute(
+                'INSERT OR IGNORE INTO album_musicians (album_id, musician_id) VALUES (?, ?)',
+                (album['id'], musician_id),
+            )
+            db.execute(
+                'INSERT OR IGNORE INTO album_genres (album_id, genre_id) VALUES (?, ?)',
+                (album['id'], genre_id),
+            )
+
+    for release in catalog['releases']:
+        musician_id = musician_ids[release['artist']]
+        genre_id = genre_ids[release['genre']]
+        album = db.execute(
+            '''SELECT id FROM albums
+               WHERE title = ? COLLATE NOCASE AND artist = ? COLLATE NOCASE LIMIT 1''',
+            (release['title'], release['artist']),
+        ).fetchone()
+        if album is None:
+            cursor = db.execute(
+                '''INSERT INTO albums
+                   (title, artist, year, genre, art_class, release_type, cover_url)
+                   VALUES (?, ?, ?, ?, 'art-imported', ?, ?)''',
+                (release['title'], release['artist'], release['year'], release['genre'],
+                 release['release_type'], release['cover_url']),
+            )
+            album_id = cursor.lastrowid
+        else:
+            album_id = album['id']
+            db.execute(
+                '''UPDATE albums SET year = CASE WHEN year = 0 THEN ? ELSE year END,
+                   cover_url = COALESCE(cover_url, ?),
+                   release_type = COALESCE(release_type, ?) WHERE id = ?''',
+                (release['year'], release['cover_url'], release['release_type'], album_id),
+            )
+
+        db.execute(
+            'INSERT OR IGNORE INTO album_musicians (album_id, musician_id) VALUES (?, ?)',
+            (album_id, musician_id),
+        )
+        db.execute(
+            'INSERT OR IGNORE INTO album_genres (album_id, genre_id) VALUES (?, ?)',
+            (album_id, genre_id),
+        )
+        for track in release['tracks']:
+            song_id = (
+                f"deezer:{musician_slugs[release['artist']]}:"
+                f"album:{release['deezer_id']}:track:{track['track_number']}"
+            )
+            existing_song = db.execute(
+                'SELECT id FROM songs WHERE musicbrainz_id = ?',
+                (song_id,),
+            ).fetchone()
+            if existing_song is None:
+                existing_song = db.execute(
+                    '''SELECT id FROM songs
+                       WHERE album_id = ? AND title = ? COLLATE NOCASE LIMIT 1''',
+                    (album_id, track['title']),
+                ).fetchone()
+            if existing_song is not None:
+                db.execute(
+                    '''UPDATE songs SET track_number = ?,
+                       length_ms = COALESCE(length_ms, ?),
+                       preview_url = COALESCE(preview_url, ?) WHERE id = ?''',
+                    (track['track_number'], track['length_ms'], track['preview_url'],
+                     existing_song['id']),
+                )
+                continue
+            db.execute(
+                '''INSERT INTO songs
+                   (musicbrainz_id, album_id, title, track_number, length_ms, preview_url)
+                   VALUES (?, ?, ?, ?, ?, ?)''',
+                (song_id, album_id, track['title'], track['track_number'],
+                 track['length_ms'], track['preview_url']),
+            )
 
 def get_album_musicians(db, album_ids):
     album_ids = list(dict.fromkeys(album_ids))
@@ -436,11 +590,40 @@ def current_account():
     if session.get('user_id'):
         with get_db() as db:
             user = db.execute('SELECT id, username FROM users WHERE id = ?', (session['user_id'],)).fetchone()
-    return {'current_user': user}
+    get_csrf_token()
+    return {'current_user': user, 'csrf_token': get_csrf_token}
 
+def get_csrf_token():
+    token = session.get('_csrf_token')
+    if token is None:
+        token = secrets.token_urlsafe(32)
+        session['_csrf_token'] = token
+    return token
+
+@app.before_request
+def validate_csrf_token():
+    if request.method == 'POST':
+        submitted = request.form.get('_csrf_token', '')
+        expected = session.get('_csrf_token', '')
+        if not expected or not secrets.compare_digest(submitted, expected):
+            abort(400, description='The form expired or could not be verified. Reload the page and try again.')
 
 def normalize_catalog_name(value):
     return re.sub(r'[^a-z0-9]+', ' ', value.lower()).strip()
+
+def parse_review_form():
+    review_text = request.form.get('review', '').strip()
+    try:
+        rating = float(request.form.get('rating', ''))
+    except ValueError:
+        rating = 0
+    category = request.form.get('category', 'Chilling').strip()
+    valid = (
+        1 <= len(review_text) <= 1000
+        and rating in [value / 2 for value in range(1, 11)]
+        and category in MOMENT_CATEGORIES
+    )
+    return (review_text, rating, category) if valid else (None, rating, category)
 
 
 @app.route('/register', methods=['GET', 'POST'])
@@ -449,8 +632,8 @@ def register():
         username = request.form.get('username', '').strip()
         password = request.form.get('password', '')
         genre_ids = [int(value) for value in request.form.getlist('genres') if value.isdigit()]
-        if not (3 <= len(username) <= 30) or not (6 <= len(password) <= 128):
-            flash('Choose a username of 3–30 characters and a password of at least 6 characters.', 'error')
+        if not re.fullmatch(r'[A-Za-z0-9_]{3,30}', username) or not (8 <= len(password) <= 128):
+            flash('Use a 3–30 character username (letters, numbers, underscores) and a password of at least 8 characters.', 'error')
         else:
             with get_db() as db:
                 if db.execute('SELECT 1 FROM users WHERE lower(username) = lower(?)', (username,)).fetchone():
@@ -464,6 +647,7 @@ def register():
                         'INSERT OR IGNORE INTO user_genres (user_id, genre_id) VALUES (?, ?)',
                         [(cursor.lastrowid, genre_id) for genre_id in genre_ids],
                     )
+                    session.clear()
                     session['user_id'] = cursor.lastrowid
                     session['username'] = username
                     flash('Your Trackd account is ready.', 'success')
@@ -479,13 +663,17 @@ def login():
         username = request.form.get('username', '').strip()
         password = request.form.get('password', '')
         with get_db() as db:
-            user = db.execute('SELECT * FROM users WHERE lower(username) = lower(?)', (username,)).fetchone()
+            user = db.execute('SELECT * FROM users WHERE username = ? COLLATE NOCASE', (username,)).fetchone()
         if user is None or not check_password_hash(user['password_hash'], password):
             flash('Incorrect username or password.', 'error')
         else:
+            session.clear()
             session['user_id'] = user['id']
             session['username'] = user['username']
             flash('Welcome back.', 'success')
+            next_page = request.form.get('next', '')
+            if next_page.startswith('/') and not next_page.startswith('//') and '\\' not in next_page:
+                return redirect(next_page)
             return redirect(url_for('account'))
     return render_template('login.html')
 
@@ -500,9 +688,12 @@ def logout():
 @app.route('/account', methods=['GET', 'POST'])
 def account():
     if not session.get('user_id'):
-        return redirect(url_for('login'))
+        return redirect(url_for('login', next=request.path))
     with get_db() as db:
         user = db.execute('SELECT * FROM users WHERE id = ?', (session['user_id'],)).fetchone()
+        if user is None:
+            session.clear()
+            return redirect(url_for('login'))
         genres = db.execute('SELECT * FROM genres ORDER BY id').fetchall()
         selected_ids = {row['genre_id'] for row in db.execute(
             'SELECT genre_id FROM user_genres WHERE user_id = ?', (user['id'],)
@@ -514,15 +705,29 @@ def account():
                 'INSERT OR IGNORE INTO user_genres (user_id, genre_id) VALUES (?, ?)',
                 [(user['id'], genre_id) for genre_id in genre_ids],
             )
-            selected_ids = set(genre_ids)
+            selected_ids = {row['genre_id'] for row in db.execute(
+                'SELECT genre_id FROM user_genres WHERE user_id = ?', (user['id'],)
+            ).fetchall()}
             flash('Your music interests were updated.', 'success')
         recommendations = db.execute('''SELECT DISTINCT albums.* FROM albums
             JOIN album_genres ON album_genres.album_id = albums.id
             JOIN user_genres ON user_genres.genre_id = album_genres.genre_id
             WHERE user_genres.user_id = ?
             ORDER BY albums.year DESC, albums.title LIMIT 12''', (user['id'],)).fetchall()
+        album_reviews = db.execute('''SELECT reviews.*, albums.title AS album_title, albums.artist
+            FROM reviews JOIN albums ON albums.id = reviews.album_id
+            WHERE reviews.user_id = ? ORDER BY reviews.created_at DESC, reviews.id DESC LIMIT 50''',
+            (user['id'],)).fetchall()
+        song_reviews = db.execute('''SELECT song_reviews.*, songs.title AS song_title, songs.id AS song_id,
+                   albums.title AS album_title, albums.artist
+            FROM song_reviews JOIN songs ON songs.id = song_reviews.song_id
+            JOIN albums ON albums.id = songs.album_id
+            WHERE song_reviews.user_id = ?
+            ORDER BY song_reviews.created_at DESC, song_reviews.id DESC LIMIT 50''',
+            (user['id'],)).fetchall()
     return render_template('account.html', user=user, genres=genres, selected_ids=selected_ids,
-                           recommendations=recommendations)
+                           recommendations=recommendations, album_reviews=album_reviews,
+                           song_reviews=song_reviews)
 
 
 @app.route('/moments')
@@ -966,7 +1171,7 @@ def songs_index():
         sort=sort,
     )
 
-@app.route('/song/<int:song_id>')
+@app.route('/song/<int:song_id>', methods=['GET', 'POST'])
 def song_detail(song_id):
     with get_db() as db:
         song = db.execute(
@@ -979,14 +1184,52 @@ def song_detail(song_id):
         ).fetchone()
         if song is None:
             abort(404)
+        if request.method == 'POST':
+            user = db.execute('SELECT id, username FROM users WHERE id = ?', (session.get('user_id'),)).fetchone()
+            if user is None:
+                session.clear()
+                flash('Log in to rate and review songs.', 'error')
+                return redirect(url_for('login', next=request.path))
+            review_text, rating, category = parse_review_form()
+            if review_text is None:
+                flash('Enter a review (up to 1,000 characters), a half-star rating, and a valid listening category.', 'error')
+            else:
+                existing = db.execute(
+                    'SELECT id FROM song_reviews WHERE user_id = ? AND song_id = ?',
+                    (user['id'], song_id),
+                ).fetchone()
+                if existing:
+                    db.execute('''UPDATE song_reviews SET display_name = ?, rating = ?, review_text = ?,
+                                  category = ?, created_at = CURRENT_TIMESTAMP WHERE id = ?''',
+                               (user['username'], rating, review_text, category, existing['id']))
+                    flash('Your song review was updated.', 'success')
+                else:
+                    db.execute('''INSERT INTO song_reviews
+                                  (song_id, user_id, display_name, rating, review_text, category)
+                                  VALUES (?, ?, ?, ?, ?, ?)''',
+                               (song_id, user['id'], user['username'], rating, review_text, category))
+                    flash('Your song review was saved to your account.', 'success')
+                db.commit()
+                return redirect(url_for('song_detail', song_id=song_id))
         genres = get_album_genres(db, [song['album_id']])[song['album_id']]
         musicians = get_album_musicians(db, [song['album_id']])[song['album_id']]
+        reviews = db.execute('''SELECT * FROM song_reviews WHERE song_id = ?
+                                ORDER BY created_at DESC, id DESC''', (song_id,)).fetchall()
+        average = db.execute('SELECT ROUND(AVG(rating), 1) FROM song_reviews WHERE song_id = ?',
+                             (song_id,)).fetchone()[0]
+        my_review = db.execute('''SELECT * FROM song_reviews
+                                  WHERE song_id = ? AND user_id = ?''',
+                               (song_id, session.get('user_id'))).fetchone()
     return render_template(
         'song.html',
         song=song,
         genres=genres,
         musicians=musicians,
         genre_slugs=GENRE_SLUGS,
+        reviews=reviews,
+        average=average,
+        my_review=my_review,
+        moment_categories=MOMENT_CATEGORIES,
     )
 
 @app.route('/genres/<slug>')
@@ -1055,22 +1298,35 @@ def album_detail(album_id):
         if album is None:
             abort(404)
         if request.method == 'POST':
-            name = request.form.get('name', '').strip()
-            body = request.form.get('review', '').strip()
-            try:
-                rating = float(request.form.get('rating', ''))
-            except ValueError:
-                rating = 0
-            category = request.form.get('category', 'Chilling').strip()
-            if not (1 <= len(name) <= 40 and 1 <= len(body) <= 1000 and rating in [x / 2 for x in range(1, 11)] and category in MOMENT_CATEGORIES):
-                flash('Enter a name, review, half-star rating, and valid listening category.', 'error')
+            user = db.execute('SELECT id, username FROM users WHERE id = ?', (session.get('user_id'),)).fetchone()
+            if user is None:
+                session.clear()
+                flash('Log in to rate and review albums.', 'error')
+                return redirect(url_for('login', next=request.path))
+            body, rating, category = parse_review_form()
+            if body is None:
+                flash('Enter a review (up to 1,000 characters), a half-star rating, and a valid listening category.', 'error')
             else:
-                db.execute('''INSERT INTO reviews (album_id, display_name, rating, review_text, category)
-                              VALUES (?, ?, ?, ?, ?)''', (album_id, name, rating, body, category))
+                existing = db.execute(
+                    'SELECT id FROM reviews WHERE user_id = ? AND album_id = ?',
+                    (user['id'], album_id),
+                ).fetchone()
+                if existing:
+                    db.execute('''UPDATE reviews SET display_name = ?, rating = ?, review_text = ?,
+                                  category = ?, created_at = CURRENT_TIMESTAMP WHERE id = ?''',
+                               (user['username'], rating, body, category, existing['id']))
+                    flash('Your album review was updated.', 'success')
+                else:
+                    db.execute('''INSERT INTO reviews
+                                  (album_id, user_id, display_name, rating, review_text, category)
+                                  VALUES (?, ?, ?, ?, ?, ?)''',
+                               (album_id, user['id'], user['username'], rating, body, category))
+                    flash('Your album review was saved to your account.', 'success')
                 db.commit()
-                flash('Your review was saved on this computer!', 'success')
                 return redirect(url_for('album_detail', album_id=album_id))
         reviews = db.execute('SELECT * FROM reviews WHERE album_id = ? ORDER BY id DESC', (album_id,)).fetchall()
+        my_review = db.execute('SELECT * FROM reviews WHERE album_id = ? AND user_id = ?',
+                               (album_id, session.get('user_id'))).fetchone()
         average = db.execute('SELECT ROUND(AVG(rating), 1) FROM reviews WHERE album_id = ?', (album_id,)).fetchone()[0]
         genres = get_album_genres(db, [album_id])[album_id]
         musicians = get_album_musicians(db, [album_id])[album_id]
@@ -1083,6 +1339,7 @@ def album_detail(album_id):
         album=album,
         reviews=reviews,
         average=average,
+        my_review=my_review,
         genres=genres,
         musicians=musicians,
         tracks=tracks,
