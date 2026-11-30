@@ -3,16 +3,17 @@
 ## Automated end-to-end checks
 
 Run with `python -m unittest discover -s tests -v`. The latest run passed all
-five tests:
+six tests:
 
-1. Browse the catalog, register, write album and song reviews, sign out, sign
+1. Verify the seven primary navigation tabs appear in the required order.
+2. Browse the catalog, register, write album and song reviews, sign out, sign
    back in, and verify both reviews remain in the account diary.
-2. Verify a signed-out visitor is sent to sign-in before reviewing and can
+3. Verify a signed-out visitor is sent to sign-in before reviewing and can
    return to the item they were viewing after signing in.
-3. Verify missing CSRF tokens and short passwords are rejected.
-4. Apply the bundled cross-genre catalog twice and verify it remains
+4. Verify missing CSRF tokens and short passwords are rejected.
+5. Apply the bundled cross-genre catalog twice and verify it remains
    duplicate-free.
-5. Upgrade a temporary database with existing reviews and verify their IDs and
+6. Upgrade a temporary database with existing reviews and verify their IDs and
    text remain intact after migration.
 
 These are automated functional checks, not a moderated usability study. No

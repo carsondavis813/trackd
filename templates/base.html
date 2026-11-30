@@ -18,8 +18,6 @@
       <a href="{{ url_for('albums_index') }}">Albums</a>
       <a href="{{ url_for('musicians_index') }}">Musicians</a>
       <a href="{{ url_for('genres_index') }}">Genres</a>
-      <a class="{{ 'active' if request.endpoint == 'moments_index' else '' }}" href="{{ url_for('moments_index') }}">Moments</a>
-      <a class="{{ 'active' if request.endpoint in ['reviews_index', 'posts_index'] else '' }}" href="{{ url_for('posts_index') }}">Posts</a>
       <a href="{{ url_for('index') }}#search">Search</a>
       {% if current_user %}<a href="{{ url_for('account') }}">My Account</a>{% else %}<a href="{{ url_for('login') }}">My Account</a>{% endif %}
     </nav>

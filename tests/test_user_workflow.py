@@ -34,6 +34,23 @@ class UserWorkflowTests(unittest.TestCase):
         connection.row_factory = sqlite3.Row
         return connection
 
+    def test_primary_navigation_has_seven_tabs_in_order(self):
+        response = self.client.get('/')
+        navigation = re.search(
+            rb'<nav aria-label="Primary navigation">(.*?)</nav>',
+            response.data,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(navigation)
+        labels = [
+            re.sub(rb'<[^>]+>', b'', label).decode().strip()
+            for label in re.findall(rb'<a\b[^>]*>(.*?)</a>', navigation.group(1), re.DOTALL)
+        ]
+        self.assertEqual(
+            labels,
+            ['For You', 'Songs', 'Albums', 'Musicians', 'Genres', 'Search', 'My Account'],
+        )
+
     def register(self, username='listener_one'):
         page = self.client.get('/register')
         return self.client.post('/register', data={
